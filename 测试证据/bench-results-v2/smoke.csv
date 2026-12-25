@@ -1,0 +1,7 @@
+elapsedTick,gameTime,blocksPlaced,blocksToPlace,state,status,remainingFuel,hasCreativeCrate,missingItem,currentTarget,printerLoaded
+1,265,2,10,RUNNING,placing,0,true,,7,100,0,true
+2,266,4,10,RUNNING,placing,0,true,,9,100,0,true
+3,267,6,10,RUNNING,placing,0,true,,11,100,0,true
+4,268,8,10,RUNNING,placing,0,true,,13,100,0,true
+5,269,10,10,RUNNING,placing,0,true,,15,100,0,true
+6,270,0,0,STOPPED,finished,0,true,,,false

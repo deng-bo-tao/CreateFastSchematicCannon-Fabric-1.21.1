@@ -1,0 +1,15 @@
+# Gradle / Loom
+.gradle/
+build/
+run/
+
+# Logs (test evidence logs live under 测试证据/ and are tracked)
+logs/
+
+# IDE
+.idea/
+out/
+*.iml
+
+# Local-only archives (release/ itself is tracked)
+release/archive/

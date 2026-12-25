@@ -1,0 +1,58 @@
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfc reload   [config change restore defaults]
+  CFC configuration reloaded.
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest setup mat5 cannon=(0,100,0) target=(6,100,0) size=10x1x1 pattern=dirt attach=chest fuel=64 replaceBE=0
+  [cfctest] SETUP ok name=mat5 file=mat5.nbt size=10x1x1 pattern=dirt attach=chest@1,100,0 fuelSlot=64 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+> cfctest fillchest 1 100 0 minecraft:dirt=5
+  [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=5 contents=[0:minecraft:dirt x5]
+> cfctest bench materials5 0 100 0 220 60 20 200
+  [cfctest] BENCH armed label=materials5 cannon=0,100,0 gameTime=24123 maxTicks=220 pauseGrace=60 settleTicks=20 maxArmTicks=200 state=PAUSED
+BENCH materials5: label=materials5 outcome=paused:missingBlock cannon=0,100,0 armGameTime=24123 startGameTime=24125 endGameTime=24186 elapsedTicks=62 progressTicks=62 stoppedElapsed=-1 wallMillis=3098 expectedBlocks=10 startPlaced=0 peakPlaced=5 placedDelta=5 blocksPerTick=0.081 blocksPerGameSecond=1.61 blocksPerRealSecond=1.61 rows=62 endState=PAUSED endStatus=missingBlock fuel=395 crate=false missingItem=minecraft:dirt x1 anchor=6,100,0 currentTarget=11,100,0 placed=5 toPlace=10 flying=0
+> cfctest report 0 100 0
+  [cfctest] REPORT cannon=0,100,0 gameTime=24189 state=PAUSED status=missingBlock placed=5 toPlace=10 fuel=395 crate=false printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=11,100,0 missingItem=minecraft:dirt x1 flying=0 flyingDetail=[] inv=[0:create:schematic x1; 4:minecraft:gunpowder x63]
+> cfctest dumpchest 1 100 0
+  [cfctest] DUMPCHEST pos=1,100,0 contents=[empty]
+> cfctest count 6 100 0 10 1 1 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=5 total=10
+> cfctest fillchest 1 100 0 minecraft:dirt=5
+  [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=5 contents=[0:minecraft:dirt x5]
+> cfctest bench materials5_resume 0 100 0 100 60 40 200
+  [cfctest] BENCH armed label=materials5_resume cannon=0,100,0 gameTime=24210 maxTicks=100 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+BENCH materials5_resume: label=materials5_resume outcome=not-ready cannon=0,100,0 armGameTime=24210 startGameTime=0 endGameTime=0 elapsedTicks=0 progressTicks=0 stoppedElapsed=-1 wallMillis=0 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=0 endState=STOPPED endStatus=finished fuel=390 crate=false missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0
+> cfctest report 0 100 0
+  [cfctest] REPORT cannon=0,100,0 gameTime=24410 state=STOPPED status=finished placed=0 toPlace=0 fuel=390 crate=false printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+> cfctest dumpchest 1 100 0
+  [cfctest] DUMPCHEST pos=1,100,0 contents=[empty]
+> cfctest count 6 100 0 10 1 1 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=10 total=10
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest setup mat0 cannon=(0,100,0) target=(6,100,0) size=10x1x1 pattern=dirt attach=chest fuel=0 replaceBE=0
+  [cfctest] SETUP ok name=mat0 file=mat0.nbt size=10x1x1 pattern=dirt attach=chest@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+> cfctest fillchest 1 100 0 none
+  [cfctest] FILLCHEST pos=1,100,0 spec=none contents=[empty]
+> cfctest bench materials0 0 100 0 150 50 0 200
+  [cfctest] BENCH armed label=materials0 cannon=0,100,0 gameTime=24441 maxTicks=150 pauseGrace=50 settleTicks=0 maxArmTicks=200 state=PAUSED
+BENCH materials0: label=materials0 outcome=not-ready cannon=0,100,0 armGameTime=24441 startGameTime=0 endGameTime=0 elapsedTicks=0 progressTicks=0 stoppedElapsed=-1 wallMillis=0 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=0 endState=PAUSED endStatus=noGunpowder fuel=0 crate=false missingItem=none anchor=6,100,0 currentTarget=5,100,0 placed=0 toPlace=10 flying=0
+> cfctest report 0 100 0
+  [cfctest] REPORT cannon=0,100,0 gameTime=24642 state=PAUSED status=noGunpowder placed=0 toPlace=10 fuel=0 crate=false printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=5,100,0 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+> cfctest count 6 100 0 10 1 1 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=0 total=10
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest setup mat5_nofuel cannon=(0,100,0) target=(6,100,0) size=10x1x1 pattern=dirt attach=chest fuel=0 replaceBE=0
+  [cfctest] SETUP ok name=mat5_nofuel file=mat5_nofuel.nbt size=10x1x1 pattern=dirt attach=chest@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+> cfctest fillchest 1 100 0 minecraft:dirt=5;minecraft:gunpowder=64
+  [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=5;minecraft:gunpowder=64 contents=[0:minecraft:dirt x5; 1:minecraft:gunpowder x64]
+> cfctest bench materials_nofuel 0 100 0 150 50 0 200
+  [cfctest] BENCH armed label=materials_nofuel cannon=0,100,0 gameTime=24668 maxTicks=150 pauseGrace=50 settleTicks=0 maxArmTicks=200 state=PAUSED
+BENCH materials_nofuel: label=materials_nofuel outcome=not-ready cannon=0,100,0 armGameTime=24668 startGameTime=0 endGameTime=0 elapsedTicks=0 progressTicks=0 stoppedElapsed=-1 wallMillis=0 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=0 endState=PAUSED endStatus=noGunpowder fuel=0 crate=false missingItem=none anchor=6,100,0 currentTarget=5,100,0 placed=0 toPlace=10 flying=0
+> cfctest report 0 100 0
+  [cfctest] REPORT cannon=0,100,0 gameTime=24868 state=PAUSED status=noGunpowder placed=0 toPlace=10 fuel=0 crate=false printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=5,100,0 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+> cfctest dumpchest 1 100 0
+  [cfctest] DUMPCHEST pos=1,100,0 contents=[0:minecraft:dirt x5; 1:minecraft:gunpowder x64]
+> cfctest count 6 100 0 10 1 1 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=0 total=10

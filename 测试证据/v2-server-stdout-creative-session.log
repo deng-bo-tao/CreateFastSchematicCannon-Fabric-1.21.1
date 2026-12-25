@@ -1,0 +1,169 @@
+[14:44:24] [main/INFO]: Loading Minecraft 1.21.1 with Fabric Loader 0.19.5
+[14:44:24] [main/WARN]: Warnings were found!
+ - 模组 'Forge Config API Port' (forgeconfigapiport) 21.1.6 建议安装 modmenu 的 任意版本，但没有安装它！
+	 - 为了最佳体验，您应该安装 modmenu 的 任意版本。
+[14:44:24] [main/INFO]: Loading 53 mods:
+	- architectury 13.0.12
+	- cfctest 1.0.0
+	- create 6.0.10.10+1.21.1
+	   |-- com_electronwill_night-config_core 3.8.0
+	   |-- com_electronwill_night-config_toml 3.8.0
+	   |-- milk 1.5.0
+	   |-- porting_lib_ufo 2.7.0
+	   |    \-- commons-logging_commons-logging 1.3.3
+	   \-- registrate-fabric 1.6.0
+	- createfastschematiccannon 2.6.3-1.21.1-fabric
+	- fabric-api 0.116.19+1.21.1
+	   |-- fabric-api-base 0.4.42+6573ed8c19
+	   |-- fabric-api-lookup-api-v1 1.6.72+7b3d111d19
+	   |-- fabric-biome-api-v1 13.0.31+d527f9fd19
+	   |-- fabric-block-api-v1 1.1.0+0bc3503219
+	   |-- fabric-block-view-api-v2 1.0.11+ebb2264e19
+	   |-- fabric-command-api-v1 1.2.49+f71b366f19
+	   |-- fabric-command-api-v2 2.2.28+6ced4dd919
+	   |-- fabric-commands-v0 0.2.66+df3654b319
+	   |-- fabric-content-registries-v0 8.0.20+b559734419
+	   |-- fabric-convention-tags-v1 2.1.7+7f945d5b19
+	   |-- fabric-convention-tags-v2 2.12.0+c3656daa19
+	   |-- fabric-crash-report-info-v1 0.2.29+0af3f5a719
+	   |-- fabric-data-attachment-api-v1 1.4.8+5b36e0f719
+	   |-- fabric-data-generation-api-v1 20.3.2+7439032a19
+	   |-- fabric-dimensions-v1 4.0.1+65213ef819
+	   |-- fabric-entity-events-v1 1.8.0+2b27e0a419
+	   |-- fabric-events-interaction-v0 0.7.14+ba9dae0619
+	   |-- fabric-game-rule-api-v1 1.0.53+6ced4dd919
+	   |-- fabric-item-api-v1 11.3.1+467044f319
+	   |-- fabric-item-group-api-v1 4.1.8+def88e3a19
+	   |-- fabric-lifecycle-events-v1 2.6.0+0865547519
+	   |-- fabric-loot-api-v2 3.0.16+3f89f5a519
+	   |-- fabric-loot-api-v3 1.0.4+3f89f5a519
+	   |-- fabric-message-api-v1 6.0.14+8aaf3aca19
+	   |-- fabric-networking-api-v1 4.3.1+d30f6a7919
+	   |-- fabric-object-builder-api-v1 15.2.2+40875a9319
+	   |-- fabric-particles-v1 4.0.2+6573ed8c19
+	   |-- fabric-recipe-api-v1 5.0.16+2475392c19
+	   |-- fabric-registry-sync-v0 5.3.2+e3eddc2119
+	   |-- fabric-rendering-data-attachment-v1 0.3.49+73761d2e19
+	   |-- fabric-rendering-fluids-v1 3.1.6+1daea21519
+	   |-- fabric-resource-conditions-api-v1 4.4.0+7439032a19
+	   |-- fabric-resource-loader-v0 1.3.2+c57a902519
+	   |-- fabric-screen-handler-api-v1 1.3.91+b559734419
+	   |-- fabric-tag-api-v1 1.3.1+1eb36c0719
+	   |-- fabric-transfer-api-v1 5.4.5+9eaf054019
+	   \-- fabric-transitive-access-wideners-v1 6.2.0+45b9699719
+	- fabricloader 0.19.5
+	   \-- mixinextras 0.5.5
+	- forgeconfigapiport 21.1.6
+	   |-- com_electronwill_night-config_core 3.8.0
+	   \-- com_electronwill_night-config_toml 3.8.0
+	- java 21
+	- minecraft 1.21.1
+[14:44:25] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/E:/mc/.minecraft/libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[14:44:26] [main/WARN]: Reference map 'forgeconfigapiport.common.refmap.json' for forgeconfigapiport.common.mixins.json could not be read. If this is a development environment you can ignore this message
+[14:44:26] [main/WARN]: Error loading class: com/electronwill/nightconfig/core/io/IoUtils (java.lang.ClassNotFoundException: com/electronwill/nightconfig/core/io/IoUtils)
+[14:44:26] [main/INFO]: [Create Reforged] No official Create assets found locally. Player will be redirected to official CurseForge page.
+[14:44:26] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[14:44:30] [main/INFO]: [cfctest] harness initialized: modId=cfctest gameDir=E:\mc\_cfc_test\server
+[14:44:30] [main/INFO]: >>> INITIALIZING CREATE MOD ON FABRIC 1.21.1 <<<
+[14:44:31] [main/INFO]: CFC configuration applied: speed=20, maxWork=20ms, tickProtection=true, lazyTick=5, blocks_unbreak=[create:blaze_burner], debug=true, gunpowderCompat=false
+[14:44:31] [main/INFO]: Create: Fast Schematic Cannon (Fabric 1.21.1 port) initialized; speed multiplier: 20
+[14:44:32] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[14:44:33] [main/INFO]: Loaded 2539 recipes
+[14:44:33] [main/INFO]: Loaded 2500 advancements
+[14:44:33] [main/WARN]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:item] are present in data pack: c:zinc_ingots
+[14:44:34] [main/INFO]: Applied 111 biome modifications to 58 of 64 new biomes in 11.95 ms
+[14:44:34] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[14:44:34] [Server thread/INFO]: Loading properties
+[14:44:34] [Server thread/INFO]: Default game type: CREATIVE
+[14:44:34] [Server thread/INFO]: Generating keypair
+[14:44:34] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25590
+[14:44:34] [Server thread/INFO]: Using default channel type
+[14:44:34] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[14:44:34] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[14:44:34] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[14:44:34] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[14:44:34] [Server thread/INFO]: Preparing level "world-cfc"
+[14:44:34] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[14:44:34] [Worker-Main-18/INFO]: Preparing spawn area: 0%
+[14:44:34] [Server thread/INFO]: Time elapsed: 303 ms
+[14:44:34] [Server thread/INFO]: Done (0.710s)! For help, type "help"
+[14:44:34] [Server thread/INFO]: Starting remote control listener
+[14:44:34] [Server thread/INFO]: Thread RCON Listener started
+[14:44:34] [Server thread/INFO]: RCON running on 127.0.0.1:25592
+[14:47:31] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:47:31] [Server thread/INFO]: [cfctest] PONG harness=cfctest gameTime=38394
+[14:47:32] [RCON Client /127.0.0.1 #2/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:47:49] [Server thread/INFO]: CfcCreative[/127.0.0.1:52867] logged in with entity id 5 at (-3.5, 73.0, 5.5)
+[14:47:49] [Server thread/INFO]: CfcCreative joined the game
+[14:48:22] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:48:23] [Server thread/WARN]: CfcCreative moved too quickly! 6.0,27.0,-1.0
+[14:48:24] [Server thread/INFO]: [cfctest] SETUP name=demo_creative file=demo_creative.nbt size=12x5x5 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,5,5]
+[14:48:24] [Server thread/INFO]: [cfctest] SETUP ok name=demo_creative file=demo_creative.nbt size=12x5x5 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,5,5]
+[14:48:24] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=39443 state=PAUSED status=ready placed=0 toPlace=0 fuel=0 crate=true printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=5,100,0 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:48:24] [RCON Client /127.0.0.1 #3/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:49:07] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:49:07] [RCON Client /127.0.0.1 #4/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:49:38] [Netty Server IO #2/ERROR]: Exception occurred in netty pipeline
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401) ~[?:?]
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434) ~[?:?]
+	at knot/io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:254) ~[netty-buffer-4.1.97.Final.jar:?]
+	at knot/io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132) ~[netty-buffer-4.1.97.Final.jar:?]
+	at knot/io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:357) ~[netty-transport-4.1.97.Final.jar:?]
+	at knot/io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151) ~[netty-transport-4.1.97.Final.jar:?]
+	at knot/io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) ~[netty-transport-4.1.97.Final.jar:?]
+	at knot/io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) ~[netty-transport-4.1.97.Final.jar:?]
+	at knot/io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) ~[netty-transport-4.1.97.Final.jar:?]
+	at knot/io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) ~[netty-transport-4.1.97.Final.jar:?]
+	at knot/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[netty-common-4.1.97.Final.jar:?]
+	at knot/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.97.Final.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[14:49:39] [Server thread/INFO]: CfcCreative lost connection: Disconnected
+[14:49:39] [Server thread/INFO]: CfcCreative left the game
+[14:49:53] [Server thread/INFO]: CfcCreative[/127.0.0.1:52974] logged in with entity id 33 at (3.5, 100.0, 5.5)
+[14:49:53] [Server thread/INFO]: CfcCreative joined the game
+[14:50:37] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:50:37] [Server thread/INFO]: [cfctest] BENCH armed label=demo_creative cannon=0,100,0 gameTime=42101 maxTicks=300 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:50:37] [Server thread/INFO]: [cfctest] BENCH armed label=demo_creative cannon=0,100,0 gameTime=42101 maxTicks=300 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:50:37] [Server thread/INFO]: [cfctest] BENCH demo_creative startRequested armGameTime=42101 startGameTime=42103 blocksToPlace=0 blocksPlaced=0
+[14:50:39] [Server thread/INFO]: [cfctest] BENCH DONE label=demo_creative outcome=stopped cannon=0,100,0 armGameTime=42101 startGameTime=42103 endGameTime=42143 elapsedTicks=41 progressTicks=41 stoppedElapsed=1 wallMillis=2043 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=41 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:50:41] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=42187 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:50:41] [RCON Client /127.0.0.1 #5/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:50:47] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:50:47] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=12x5x5 block=minecraft:dirt count=300 total=300
+[14:50:48] [RCON Client /127.0.0.1 #6/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:51:31] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:51:31] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:51:31] [Server thread/INFO]: [cfctest] SETUP name=demo_creative2 file=demo_creative2.nbt size=12x5x5 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,5,5]
+[14:51:31] [Server thread/INFO]: [cfctest] SETUP ok name=demo_creative2 file=demo_creative2.nbt size=12x5x5 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,5,5]
+[14:51:33] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=43230 state=PAUSED status=ready placed=0 toPlace=300 fuel=0 crate=true printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=5,100,0 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:51:33] [RCON Client /127.0.0.1 #7/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:51:38] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:51:38] [Server thread/INFO]: [cfctest] BENCH armed label=demo_creative2 cannon=0,100,0 gameTime=43331 maxTicks=300 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:51:38] [Server thread/INFO]: [cfctest] BENCH armed label=demo_creative2 cannon=0,100,0 gameTime=43331 maxTicks=300 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:51:38] [Server thread/INFO]: [cfctest] BENCH demo_creative2 startRequested armGameTime=43331 startGameTime=43333 blocksToPlace=300 blocksPlaced=0
+[14:51:42] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=43416 state=RUNNING status=placing placed=153 toPlace=300 fuel=0 crate=true printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=14,102,2 missingItem=none flying=1 flyingDetail=[14,102,2:8/15] inv=[0:create:schematic x1]
+[14:51:43] [RCON Client /127.0.0.1 #8/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:51:49] [Server thread/INFO]: [cfctest] BENCH DONE label=demo_creative2 outcome=stopped cannon=0,100,0 armGameTime=43331 startGameTime=43333 endGameTime=43538 elapsedTicks=206 progressTicks=165 stoppedElapsed=166 wallMillis=10299 expectedBlocks=300 startPlaced=0 peakPlaced=300 placedDelta=300 blocksPerTick=1.818 blocksPerGameSecond=36.36 blocksPerRealSecond=29.13 rows=206 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=1 flyingDetail=[17,104,4:0/16] inv=[1:create:empty_schematic x1]
+[14:52:04] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:52:04] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=12x5x5 block=minecraft:dirt count=300 total=300
+[14:52:05] [RCON Client /127.0.0.1 #9/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:53:13] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:53:14] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=45240 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:53:14] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=12x5x5 block=minecraft:dirt count=300 total=300
+[14:53:14] [RCON Client /127.0.0.1 #10/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:53:30] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:53:30] [Server thread/INFO]: CfcCreative lost connection: creative test complete
+[14:53:30] [Server thread/INFO]: CfcCreative left the game
+[14:53:30] [Server thread/INFO]: Stopping server
+[14:53:30] [Server thread/INFO]: Saving players
+[14:53:30] [Server thread/INFO]: Saving worlds
+[14:53:30] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world-cfc]'/minecraft:overworld
+[14:53:31] [RCON Client /127.0.0.1 #11/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:53:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world-cfc]'/minecraft:the_nether
+[14:53:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world-cfc]'/minecraft:the_end
+[14:53:31] [Server thread/INFO]: ThreadedAnvilChunkStorage (world-cfc): All chunks are saved
+[14:53:31] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:53:31] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:53:31] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[14:53:31] [Server thread/INFO]: Thread RCON Listener stopped

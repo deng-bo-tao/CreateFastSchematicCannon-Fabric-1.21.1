@@ -1,0 +1,10 @@
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [6,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [7,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [8,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [9,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [10,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [11,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [12,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [13,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [14,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [15,100,0] is forbid by CFC

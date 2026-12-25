@@ -1,0 +1,103 @@
+> cfc reload   [config change restore defaults]
+  CFC configuration reloaded.
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest fill 6 100 0 10 1 1 create:blaze_burner
+  [cfctest] FILL from=6,100,0 size=10x1x1 block=create:blaze_burner set=10
+> cfctest setup v2_burner_prot cannon=(0,100,0) target=(6,100,0) size=10x1x1 pattern=dirt attach=creative fuel=0 replaceBE=1
+  [cfctest] SETUP ok name=v2_burner_prot file=v2_burner_prot.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=true cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+> cfctest bench v2_burner_prot 0 100 0 150 25 20 200
+  [cfctest] BENCH armed label=v2_burner_prot cannon=0,100,0 gameTime=20863 maxTicks=150 pauseGrace=25 settleTicks=20 maxArmTicks=200 state=STOPPED
+BENCH v2_burner_prot: label=v2_burner_prot outcome=stopped cannon=0,100,0 armGameTime=20863 startGameTime=20865 endGameTime=20885 elapsedTicks=21 progressTicks=21 stoppedElapsed=1 wallMillis=1048 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=21 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0
+> cfctest report 0 100 0
+  [cfctest] REPORT cannon=0,100,0 gameTime=20888 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+> cfctest cfcstate 0 100 0
+  [cfctest] CFCSTATE cannon=0,100,0 IsNotLoad=false blockedBlueprint=empty MissingTick=true MissingCount=0 lagThrottled=false
+> cfctest count 6 100 0 10 1 1 create:blaze_burner
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=create:blaze_burner count=10 total=10
+> cfctest count 6 100 0 10 1 1 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=0 total=10
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest fill 6 100 0 10 1 1 create:blaze_burner
+  [cfctest] FILL from=6,100,0 size=10x1x1 block=create:blaze_burner set=10
+> cfctest setup v2_burner_mat cannon=(0,100,0) target=(6,100,0) size=10x1x1 pattern=dirt attach=chest fuel=64 replaceBE=1
+  [cfctest] SETUP ok name=v2_burner_mat file=v2_burner_mat.nbt size=10x1x1 pattern=dirt attach=chest@1,100,0 fuelSlot=64 replaceBE=true cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+> cfctest fillchest 1 100 0 minecraft:dirt=10;minecraft:gunpowder=64
+  [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=10;minecraft:gunpowder=64 contents=[0:minecraft:dirt x10; 1:minecraft:gunpowder x64]
+> cfctest setfuel 0 100 0 400
+  [cfctest] SETFUEL cannon=0,100,0 remainingFuel=400 inv=[0:create:schematic x1; 4:minecraft:gunpowder x63]
+> cfctest bench v2_burner_mat 0 100 0 150 25 20 200
+  [cfctest] BENCH armed label=v2_burner_mat cannon=0,100,0 gameTime=20935 maxTicks=150 pauseGrace=25 settleTicks=20 maxArmTicks=200 state=PAUSED
+BENCH v2_burner_mat: label=v2_burner_mat outcome=stopped cannon=0,100,0 armGameTime=20935 startGameTime=20937 endGameTime=20957 elapsedTicks=21 progressTicks=21 stoppedElapsed=1 wallMillis=1050 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=21 endState=STOPPED endStatus=finished fuel=400 crate=false missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0
+> cfctest report 0 100 0
+  [cfctest] REPORT cannon=0,100,0 gameTime=20961 state=STOPPED status=finished placed=0 toPlace=0 fuel=400 crate=false printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+> cfctest dumpchest 1 100 0
+  [cfctest] DUMPCHEST pos=1,100,0 contents=[0:minecraft:dirt x10; 1:minecraft:gunpowder x64]
+> cfctest dumpinv 0 100 0
+  [cfctest] DUMPINV pos=0,100,0 contents=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+> cfctest count 6 100 0 10 1 1 create:blaze_burner
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=create:blaze_burner count=10 total=10
+> cfctest count 6 100 0 10 1 1 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=0 total=10
+> cfc reload   [config change blocks_unbreak=[]]
+  CFC configuration reloaded.
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest fill 6 100 0 10 1 1 create:blaze_burner
+  [cfctest] FILL from=6,100,0 size=10x1x1 block=create:blaze_burner set=10
+> cfctest setup v2_burner_clear cannon=(0,100,0) target=(6,100,0) size=10x1x1 pattern=dirt attach=chest fuel=64 replaceBE=1
+  [cfctest] SETUP ok name=v2_burner_clear file=v2_burner_clear.nbt size=10x1x1 pattern=dirt attach=chest@1,100,0 fuelSlot=64 replaceBE=true cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+> cfctest fillchest 1 100 0 minecraft:dirt=10;minecraft:gunpowder=64
+  [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=10;minecraft:gunpowder=64 contents=[0:minecraft:dirt x10; 1:minecraft:gunpowder x64]
+> cfctest setfuel 0 100 0 400
+  [cfctest] SETFUEL cannon=0,100,0 remainingFuel=400 inv=[0:create:schematic x1; 4:minecraft:gunpowder x63]
+> cfctest bench v2_burner_clear 0 100 0 200 25 40 200
+  [cfctest] BENCH armed label=v2_burner_clear cannon=0,100,0 gameTime=21018 maxTicks=200 pauseGrace=25 settleTicks=40 maxArmTicks=200 state=PAUSED
+BENCH v2_burner_clear: label=v2_burner_clear outcome=stopped cannon=0,100,0 armGameTime=21018 startGameTime=21020 endGameTime=21065 elapsedTicks=46 progressTicks=5 stoppedElapsed=6 wallMillis=2301 expectedBlocks=10 startPlaced=0 peakPlaced=10 placedDelta=10 blocksPerTick=2.000 blocksPerGameSecond=40.00 blocksPerRealSecond=4.35 rows=46 endState=STOPPED endStatus=finished fuel=390 crate=false missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0
+> cfctest report 0 100 0
+  [cfctest] REPORT cannon=0,100,0 gameTime=21068 state=STOPPED status=finished placed=0 toPlace=0 fuel=390 crate=false printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+> cfctest dumpchest 1 100 0
+  [cfctest] DUMPCHEST pos=1,100,0 contents=[1:minecraft:gunpowder x64]
+> cfctest dumpinv 0 100 0
+  [cfctest] DUMPINV pos=0,100,0 contents=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+> cfctest count 6 100 0 10 1 1 create:blaze_burner
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=create:blaze_burner count=0 total=10
+> cfctest count 6 100 0 10 1 1 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=10 total=10
+> cfc reload   [config change blocks_unbreak=["minecraft:stone"]]
+  CFC configuration reloaded.
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest fill 6 100 0 10 1 1 minecraft:stone
+  [cfctest] FILL from=6,100,0 size=10x1x1 block=minecraft:stone set=10
+> cfctest setup v2_stone_prot cannon=(0,100,0) target=(6,100,0) size=10x1x1 pattern=dirt attach=creative fuel=0 replaceBE=0
+  [cfctest] SETUP ok name=v2_stone_prot file=v2_stone_prot.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+> cfctest bench v2_stone_prot 0 100 0 150 25 20 200
+  [cfctest] BENCH armed label=v2_stone_prot cannon=0,100,0 gameTime=21114 maxTicks=150 pauseGrace=25 settleTicks=20 maxArmTicks=200 state=STOPPED
+BENCH v2_stone_prot: label=v2_stone_prot outcome=stopped cannon=0,100,0 armGameTime=21114 startGameTime=21117 endGameTime=21137 elapsedTicks=21 progressTicks=21 stoppedElapsed=1 wallMillis=1049 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=21 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0
+> cfctest report 0 100 0
+  [cfctest] REPORT cannon=0,100,0 gameTime=21140 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+> cfctest count 6 100 0 10 1 1 minecraft:stone
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:stone count=10 total=10
+> cfctest count 6 100 0 10 1 1 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=0 total=10
+> cfc reload   [config change blocks_unbreak=[] (stone)]
+  CFC configuration reloaded.
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest fill 6 100 0 10 1 1 minecraft:stone
+  [cfctest] FILL from=6,100,0 size=10x1x1 block=minecraft:stone set=10
+> cfctest setup v2_stone_clear cannon=(0,100,0) target=(6,100,0) size=10x1x1 pattern=dirt attach=creative fuel=0 replaceBE=0
+  [cfctest] SETUP ok name=v2_stone_clear file=v2_stone_clear.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+> cfctest bench v2_stone_clear 0 100 0 120 25 40 200
+  [cfctest] BENCH armed label=v2_stone_clear cannon=0,100,0 gameTime=21176 maxTicks=120 pauseGrace=25 settleTicks=40 maxArmTicks=200 state=PAUSED
+BENCH v2_stone_clear: label=v2_stone_clear outcome=stopped cannon=0,100,0 armGameTime=21176 startGameTime=21178 endGameTime=21223 elapsedTicks=46 progressTicks=5 stoppedElapsed=6 wallMillis=2300 expectedBlocks=10 startPlaced=0 peakPlaced=10 placedDelta=10 blocksPerTick=2.000 blocksPerGameSecond=40.00 blocksPerRealSecond=4.35 rows=46 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0
+> cfctest report 0 100 0
+  [cfctest] REPORT cannon=0,100,0 gameTime=21226 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+> cfctest count 6 100 0 10 1 1 minecraft:stone
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:stone count=0 total=10
+> cfctest count 6 100 0 10 1 1 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=10 total=10
+> cfc reload   [config change restore defaults]
+  CFC configuration reloaded.

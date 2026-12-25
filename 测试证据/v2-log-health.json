@@ -1,0 +1,104 @@
+{
+  "logLines": 518,
+  "Ticking": 0,
+  "ConcurrentModification": 0,
+  "MixinFailed": 0,
+  "Exception": 0,
+  "ERROR": 0,
+  "WARN": 8,
+  "forbidLines": 40,
+  "cfcApplied": 1,
+  "gameTimeMax": 28096,
+  "warnGroups": {
+    "Warnings were found!": 1,
+    "Reference map 'forgeconfigapiport.common.refmap.json' for forgeconfigapiport.common.mixins.json could not be read. If this is a de": 1,
+    "Error loading class: com/electronwill/nightconfig/core/io/IoUtils (java.lang.ClassNotFoundException: com/electronwill/nightconfig/": 1,
+    "Not all defined tags for registry ResourceKey[minecraft:root / minecraft:item] are present in data pack: c:zinc_ingots": 1,
+    "**** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!": 1,
+    "The server will make no attempt to authenticate usernames. Beware.": 1,
+    "While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any u": 1,
+    "To change this, set \"online-mode\" to \"true\" in the server.properties file.": 1
+  },
+  "forbidLocations": [
+    [
+      "create:blaze_burner",
+      "10,100,0"
+    ],
+    [
+      "create:blaze_burner",
+      "11,100,0"
+    ],
+    [
+      "create:blaze_burner",
+      "12,100,0"
+    ],
+    [
+      "create:blaze_burner",
+      "13,100,0"
+    ],
+    [
+      "create:blaze_burner",
+      "14,100,0"
+    ],
+    [
+      "create:blaze_burner",
+      "15,100,0"
+    ],
+    [
+      "create:blaze_burner",
+      "6,100,0"
+    ],
+    [
+      "create:blaze_burner",
+      "7,100,0"
+    ],
+    [
+      "create:blaze_burner",
+      "8,100,0"
+    ],
+    [
+      "create:blaze_burner",
+      "9,100,0"
+    ],
+    [
+      "minecraft:stone",
+      "10,100,0"
+    ],
+    [
+      "minecraft:stone",
+      "11,100,0"
+    ],
+    [
+      "minecraft:stone",
+      "12,100,0"
+    ],
+    [
+      "minecraft:stone",
+      "13,100,0"
+    ],
+    [
+      "minecraft:stone",
+      "14,100,0"
+    ],
+    [
+      "minecraft:stone",
+      "15,100,0"
+    ],
+    [
+      "minecraft:stone",
+      "6,100,0"
+    ],
+    [
+      "minecraft:stone",
+      "7,100,0"
+    ],
+    [
+      "minecraft:stone",
+      "8,100,0"
+    ],
+    [
+      "minecraft:stone",
+      "9,100,0"
+    ]
+  ]
+}

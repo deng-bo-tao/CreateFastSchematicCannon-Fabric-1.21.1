@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": ["${mod_authors}"],
+  "contributors": [
+    "zjh252177 (Fabric TOML/reload and icon integration reference)",
+    "deng-bo-tao (Fabric 1.21.1 port)"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/create-fast-schematic-cannon",
+    "sources": "https://github.com/duckgun13476/Create-FastCannon"
+  },
+  "license": "${mod_license}",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.Pink_Cats.createfastschematiccannon.Createfastschematiccannon"
+    ]
+  },
+  "mixins": [
+    "createfastschematiccannon.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": ">=${fabric_api_version}",
+    "create": ">=${create_version}",
+    "forgeconfigapiport": ">=21.1.3"
+  }
+}

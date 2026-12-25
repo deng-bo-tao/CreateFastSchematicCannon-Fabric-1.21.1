@@ -1,0 +1,1052 @@
+{
+  "candidate": {
+    "jar": "CreateFastSchematicCannon-2.6.3-1.21.1-fabric.jar",
+    "sha256": "02C4D3CEE46765135DA918FEC31B5E25AACF498ABD8A376AD1260810986587F5",
+    "size": 84136,
+    "harnessSha256": "17248A671404183A52C770EA78DF9DFF817D357F9A007F6B694EAEE878BF70E9",
+    "testedAt": "2026-12-25 14:30-14:44 Asia/Shanghai"
+  },
+  "benches": {
+    "fast_window": {
+      "outcome": "window",
+      "expectedBlocks": "600",
+      "startPlaced": "0",
+      "peakPlaced": "382",
+      "placedDelta": "382",
+      "progressTicks": "210",
+      "elapsedTicks": "210",
+      "blocksPerTick": "1.819",
+      "blocksPerGameSecond": "36.38",
+      "endState": "RUNNING",
+      "endStatus": "placing",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "1",
+      "flyingDetail": "[15,106,1:8/16]",
+      "rows": "210"
+    },
+    "base_window": {
+      "outcome": "window",
+      "expectedBlocks": "600",
+      "startPlaced": "0",
+      "peakPlaced": "20",
+      "placedDelta": "20",
+      "progressTicks": "210",
+      "elapsedTicks": "210",
+      "blocksPerTick": "0.095",
+      "blocksPerGameSecond": "1.90",
+      "endState": "RUNNING",
+      "endStatus": "placing",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "2",
+      "flyingDetail": "[12,100,1:2/13; 13,100,1:14/14]",
+      "rows": "210"
+    },
+    "base_full": {
+      "outcome": "stopped",
+      "expectedBlocks": "20",
+      "startPlaced": "0",
+      "peakPlaced": "20",
+      "placedDelta": "20",
+      "progressTicks": "220",
+      "elapsedTicks": "261",
+      "blocksPerTick": "0.091",
+      "blocksPerGameSecond": "1.82",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "261"
+    },
+    "fast_full": {
+      "outcome": "stopped",
+      "expectedBlocks": "300",
+      "startPlaced": "0",
+      "peakPlaced": "300",
+      "placedDelta": "300",
+      "progressTicks": "165",
+      "elapsedTicks": "206",
+      "blocksPerTick": "1.818",
+      "blocksPerGameSecond": "36.36",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "1",
+      "flyingDetail": "[17,104,4:0/16]",
+      "rows": "206"
+    },
+    "materials5": {
+      "outcome": "paused:missingBlock",
+      "expectedBlocks": "10",
+      "startPlaced": "0",
+      "peakPlaced": "5",
+      "placedDelta": "5",
+      "progressTicks": "62",
+      "elapsedTicks": "62",
+      "blocksPerTick": "0.081",
+      "blocksPerGameSecond": "1.61",
+      "endState": "PAUSED",
+      "endStatus": "missingBlock",
+      "fuel": "395",
+      "crate": "false",
+      "missingItem": "minecraft:dirt x1",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "62"
+    },
+    "materials5_resume": {
+      "outcome": "not-ready",
+      "expectedBlocks": "0",
+      "startPlaced": "0",
+      "peakPlaced": "0",
+      "placedDelta": "0",
+      "progressTicks": "0",
+      "elapsedTicks": "0",
+      "blocksPerTick": "0.000",
+      "blocksPerGameSecond": "0.00",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "390",
+      "crate": "false",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "0"
+    },
+    "materials0": {
+      "outcome": "not-ready",
+      "expectedBlocks": "0",
+      "startPlaced": "0",
+      "peakPlaced": "0",
+      "placedDelta": "0",
+      "progressTicks": "0",
+      "elapsedTicks": "0",
+      "blocksPerTick": "0.000",
+      "blocksPerGameSecond": "0.00",
+      "endState": "PAUSED",
+      "endStatus": "noGunpowder",
+      "fuel": "0",
+      "crate": "false",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "0"
+    },
+    "materials_nofuel": {
+      "outcome": "not-ready",
+      "expectedBlocks": "0",
+      "startPlaced": "0",
+      "peakPlaced": "0",
+      "placedDelta": "0",
+      "progressTicks": "0",
+      "elapsedTicks": "0",
+      "blocksPerTick": "0.000",
+      "blocksPerGameSecond": "0.00",
+      "endState": "PAUSED",
+      "endStatus": "noGunpowder",
+      "fuel": "0",
+      "crate": "false",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "0"
+    },
+    "gp_compat": {
+      "outcome": "paused:missingBlock",
+      "expectedBlocks": "10",
+      "startPlaced": "0",
+      "peakPlaced": "5",
+      "placedDelta": "5",
+      "progressTicks": "62",
+      "elapsedTicks": "62",
+      "blocksPerTick": "0.081",
+      "blocksPerGameSecond": "1.61",
+      "endState": "PAUSED",
+      "endStatus": "missingBlock",
+      "fuel": "395",
+      "crate": "false",
+      "missingItem": "minecraft:dirt x1",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "62"
+    },
+    "gp_nocompat": {
+      "outcome": "not-ready",
+      "expectedBlocks": "0",
+      "startPlaced": "0",
+      "peakPlaced": "0",
+      "placedDelta": "0",
+      "progressTicks": "0",
+      "elapsedTicks": "0",
+      "blocksPerTick": "0.000",
+      "blocksPerGameSecond": "0.00",
+      "endState": "PAUSED",
+      "endStatus": "noGunpowder",
+      "fuel": "0",
+      "crate": "false",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "0"
+    },
+    "gp_none": {
+      "outcome": "not-ready",
+      "expectedBlocks": "0",
+      "startPlaced": "0",
+      "peakPlaced": "0",
+      "placedDelta": "0",
+      "progressTicks": "0",
+      "elapsedTicks": "0",
+      "blocksPerTick": "0.000",
+      "blocksPerGameSecond": "0.00",
+      "endState": "PAUSED",
+      "endStatus": "noGunpowder",
+      "fuel": "0",
+      "crate": "false",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "0"
+    },
+    "notickprotect": {
+      "outcome": "stopped",
+      "expectedBlocks": "300",
+      "startPlaced": "0",
+      "peakPlaced": "300",
+      "placedDelta": "300",
+      "progressTicks": "165",
+      "elapsedTicks": "206",
+      "blocksPerTick": "1.818",
+      "blocksPerGameSecond": "36.36",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "1",
+      "flyingDetail": "[17,104,4:0/16]",
+      "rows": "206"
+    },
+    "budget1": {
+      "outcome": "stopped",
+      "expectedBlocks": "24",
+      "startPlaced": "0",
+      "peakPlaced": "24",
+      "placedDelta": "24",
+      "progressTicks": "13",
+      "elapsedTicks": "54",
+      "blocksPerTick": "1.846",
+      "blocksPerGameSecond": "36.92",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "1",
+      "flyingDetail": "[17,101,0:0/16]",
+      "rows": "54"
+    },
+    "speed400": {
+      "outcome": "stopped",
+      "expectedBlocks": "480",
+      "startPlaced": "0",
+      "peakPlaced": "473",
+      "placedDelta": "473",
+      "progressTicks": "13",
+      "elapsedTicks": "54",
+      "blocksPerTick": "36.385",
+      "blocksPerGameSecond": "727.69",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "1",
+      "flyingDetail": "[17,107,4:1/17]",
+      "rows": "54"
+    },
+    "speed400protected": {
+      "outcome": "stopped",
+      "expectedBlocks": "480",
+      "startPlaced": "0",
+      "peakPlaced": "473",
+      "placedDelta": "473",
+      "progressTicks": "13",
+      "elapsedTicks": "54",
+      "blocksPerTick": "36.385",
+      "blocksPerGameSecond": "727.69",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "1",
+      "flyingDetail": "[17,107,4:1/17]",
+      "rows": "54"
+    },
+    "lazy1": {
+      "outcome": "stopped",
+      "expectedBlocks": "10",
+      "startPlaced": "0",
+      "peakPlaced": "10",
+      "placedDelta": "10",
+      "progressTicks": "5",
+      "elapsedTicks": "36",
+      "blocksPerTick": "2.000",
+      "blocksPerGameSecond": "40.00",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "36"
+    },
+    "v2_burner_prot": {
+      "outcome": "stopped",
+      "expectedBlocks": "0",
+      "startPlaced": "0",
+      "peakPlaced": "0",
+      "placedDelta": "0",
+      "progressTicks": "21",
+      "elapsedTicks": "21",
+      "blocksPerTick": "0.000",
+      "blocksPerGameSecond": "0.00",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "21"
+    },
+    "v2_burner_mat": {
+      "outcome": "stopped",
+      "expectedBlocks": "0",
+      "startPlaced": "0",
+      "peakPlaced": "0",
+      "placedDelta": "0",
+      "progressTicks": "21",
+      "elapsedTicks": "21",
+      "blocksPerTick": "0.000",
+      "blocksPerGameSecond": "0.00",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "400",
+      "crate": "false",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "21"
+    },
+    "v2_burner_clear": {
+      "outcome": "stopped",
+      "expectedBlocks": "10",
+      "startPlaced": "0",
+      "peakPlaced": "10",
+      "placedDelta": "10",
+      "progressTicks": "5",
+      "elapsedTicks": "46",
+      "blocksPerTick": "2.000",
+      "blocksPerGameSecond": "40.00",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "390",
+      "crate": "false",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "46"
+    },
+    "v2_stone_prot": {
+      "outcome": "stopped",
+      "expectedBlocks": "0",
+      "startPlaced": "0",
+      "peakPlaced": "0",
+      "placedDelta": "0",
+      "progressTicks": "21",
+      "elapsedTicks": "21",
+      "blocksPerTick": "0.000",
+      "blocksPerGameSecond": "0.00",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "21"
+    },
+    "v2_stone_clear": {
+      "outcome": "stopped",
+      "expectedBlocks": "10",
+      "startPlaced": "0",
+      "peakPlaced": "10",
+      "placedDelta": "10",
+      "progressTicks": "5",
+      "elapsedTicks": "46",
+      "blocksPerTick": "2.000",
+      "blocksPerGameSecond": "40.00",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "46"
+    },
+    "v2_burner_mat2": {
+      "outcome": "stopped",
+      "expectedBlocks": "0",
+      "startPlaced": "0",
+      "peakPlaced": "0",
+      "placedDelta": "0",
+      "progressTicks": "21",
+      "elapsedTicks": "21",
+      "blocksPerTick": "0.000",
+      "blocksPerGameSecond": "0.00",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "400",
+      "crate": "false",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "21"
+    },
+    "v2_burner_clear2": {
+      "outcome": "stopped",
+      "expectedBlocks": "10",
+      "startPlaced": "0",
+      "peakPlaced": "10",
+      "placedDelta": "10",
+      "progressTicks": "5",
+      "elapsedTicks": "46",
+      "blocksPerTick": "2.000",
+      "blocksPerGameSecond": "40.00",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "390",
+      "crate": "false",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "46"
+    },
+    "v2_ids_unknown": {
+      "outcome": "stopped",
+      "expectedBlocks": "10",
+      "startPlaced": "0",
+      "peakPlaced": "10",
+      "placedDelta": "10",
+      "progressTicks": "5",
+      "elapsedTicks": "46",
+      "blocksPerTick": "2.000",
+      "blocksPerGameSecond": "40.00",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "46"
+    },
+    "v2_ids_invalid_kept": {
+      "outcome": "stopped",
+      "expectedBlocks": "10",
+      "startPlaced": "0",
+      "peakPlaced": "10",
+      "placedDelta": "10",
+      "progressTicks": "5",
+      "elapsedTicks": "46",
+      "blocksPerTick": "2.000",
+      "blocksPerGameSecond": "40.00",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "46"
+    },
+    "v2_ids_bad_speed": {
+      "outcome": "stopped",
+      "expectedBlocks": "10",
+      "startPlaced": "0",
+      "peakPlaced": "10",
+      "placedDelta": "10",
+      "progressTicks": "5",
+      "elapsedTicks": "36",
+      "blocksPerTick": "2.000",
+      "blocksPerGameSecond": "40.00",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "1",
+      "flyingDetail": "[15,100,0:0/15]",
+      "rows": "36"
+    },
+    "recoveredByAnchor": {
+      "outcome": "stopped",
+      "expectedBlocks": "10",
+      "startPlaced": "0",
+      "peakPlaced": "10",
+      "placedDelta": "10",
+      "progressTicks": "5",
+      "elapsedTicks": "46",
+      "blocksPerTick": "2.000",
+      "blocksPerGameSecond": "40.00",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "46"
+    },
+    "blockedBench": {
+      "outcome": "not-ready",
+      "expectedBlocks": "0",
+      "startPlaced": "0",
+      "peakPlaced": "0",
+      "placedDelta": "0",
+      "progressTicks": "0",
+      "elapsedTicks": "0",
+      "blocksPerTick": "0.000",
+      "blocksPerGameSecond": "0.00",
+      "endState": "STOPPED",
+      "endStatus": "targetOutsideRange",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "0"
+    },
+    "afterClear": {
+      "outcome": "stopped",
+      "expectedBlocks": "10",
+      "startPlaced": "0",
+      "peakPlaced": "10",
+      "placedDelta": "10",
+      "progressTicks": "5",
+      "elapsedTicks": "46",
+      "blocksPerTick": "2.000",
+      "blocksPerGameSecond": "40.00",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "46"
+    },
+    "v2_speed400_settle": {
+      "outcome": "stopped",
+      "expectedBlocks": "480",
+      "startPlaced": "0",
+      "peakPlaced": "473",
+      "placedDelta": "473",
+      "progressTicks": "13",
+      "elapsedTicks": "154",
+      "blocksPerTick": "36.385",
+      "blocksPerGameSecond": "727.69",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "154"
+    },
+    "v2_speed400_budget1": {
+      "outcome": "stopped",
+      "expectedBlocks": "480",
+      "startPlaced": "0",
+      "peakPlaced": "473",
+      "placedDelta": "473",
+      "progressTicks": "13",
+      "elapsedTicks": "154",
+      "blocksPerTick": "36.385",
+      "blocksPerGameSecond": "727.69",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "154"
+    },
+    "v2_budget_chest": {
+      "outcome": "stopped",
+      "expectedBlocks": "480",
+      "startPlaced": "0",
+      "peakPlaced": "462",
+      "placedDelta": "462",
+      "progressTicks": "13",
+      "elapsedTicks": "154",
+      "blocksPerTick": "35.538",
+      "blocksPerGameSecond": "710.77",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "320",
+      "crate": "false",
+      "missingItem": "none",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "rows": "154"
+    }
+  },
+  "world": {
+    "phase_a_world": {
+      "fast_window": 390,
+      "base_window": 20,
+      "base_full": 20,
+      "fast_full": 300
+    },
+    "materials5_world": {
+      "dirt": 5
+    },
+    "materials5_resume_world": {
+      "dirt": 10
+    },
+    "materials0_world": {
+      "dirt": 0
+    },
+    "materials_nofuel_world": {
+      "dirt": 0
+    },
+    "gp_compat_world": {
+      "dirt": 5
+    },
+    "gp_nocompat_world": {
+      "dirt": 0
+    },
+    "notickprotect_world": {
+      "dirt": 300
+    },
+    "budget1_world": {
+      "dirt": 24
+    },
+    "speed400_world": {
+      "dirt": 479
+    },
+    "speed400protected_world": {
+      "dirt": 479
+    },
+    "lazy1_world": {
+      "dirt": 10
+    },
+    "v2_burner_prot_world": {
+      "burner": 10,
+      "dirt": 0,
+      "forbidLogLines": 10
+    },
+    "v2_burner_mat_world": {
+      "burner": 10,
+      "dirt": 0,
+      "forbidLogLines": 10,
+      "dumpinv": "[cfctest] DUMPINV pos=0,100,0 contents=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]"
+    },
+    "v2_burner_clear_world": {
+      "burner": 0,
+      "dirt": 10,
+      "forbidLogLines": 0,
+      "dumpinv": "[cfctest] DUMPINV pos=0,100,0 contents=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]"
+    },
+    "v2_stone_prot_world": {
+      "stone": 10,
+      "dirt": 0,
+      "forbidLogLines": 10
+    },
+    "v2_stone_clear_world": {
+      "stone": 0,
+      "dirt": 10,
+      "forbidLogLines": 0
+    },
+    "v2_burner_mat2_world": {
+      "burner": 10,
+      "dirt": 0,
+      "forbidLogLines": 10
+    },
+    "v2_burner_clear2_world": {
+      "burner": 0,
+      "dirt": 10,
+      "forbidLogLines": 0
+    },
+    "v2_ids_unknown_world": {
+      "stone": 0,
+      "dirt": 10
+    },
+    "v2_ids_invalid_kept_world": {
+      "stone": 0,
+      "dirt": 10
+    },
+    "v2_ids_bad_speed_world": {
+      "dirt": 9
+    },
+    "recoveredByAnchor_world": {
+      "dirt": 10
+    },
+    "afterClear_world": {
+      "dirt": 10
+    },
+    "v2_speed400_settle_world": {
+      "dirt": 480
+    },
+    "v2_speed400_budget1_world": {
+      "dirt": 480
+    },
+    "v2_budget_chest_world": {
+      "dirt": 480
+    }
+  },
+  "notes": [
+    "v2 only; v1 data archived under old-jar-80F014B2/",
+    "chunk forceload required in this player-less isolated server (see report section 1.1)",
+    "Fast window/baseline window measured over 210 game ticks with the same 600-block blueprint: 382 vs 20 blocks = 19.1x (steady-state theory 20x = (20/11)/(1/11))",
+    "high-speed runs (SpeedupPerTick=400) undercount peakPlaced/placedDelta by the final-tick batch because finishedPrinting resets blocksPlaced in the same tick; world COUNT=480/480 confirms completion",
+    "MaxCannonWorkMillisPerTick=1 showed no observable throttling in tested scenarios (soft budget only between virtual ticks)",
+    "gunpowder_blocks_compat default is false in this port TOML (upstream TOML default was true); external plain gunpowder verified with it set to true; cratedelight bag not installed/not tested",
+    "FCP config watcher disabled in test env for deterministic /cfc reload; BOM incident was a test-script issue"
+  ],
+  "logHealth": {
+    "logLines": 518,
+    "Ticking": 0,
+    "ConcurrentModification": 0,
+    "MixinFailed": 0,
+    "Exception": 0,
+    "ERROR": 0,
+    "WARN": 8,
+    "forbidLines": 40,
+    "cfcApplied": 1,
+    "gameTimeMax": 28096,
+    "warnGroups": {
+      "Warnings were found!": 1,
+      "Reference map 'forgeconfigapiport.common.refmap.json' for forgeconfigapiport.common.mixins.json could not be read. If this is a de": 1,
+      "Error loading class: com/electronwill/nightconfig/core/io/IoUtils (java.lang.ClassNotFoundException: com/electronwill/nightconfig/": 1,
+      "Not all defined tags for registry ResourceKey[minecraft:root / minecraft:item] are present in data pack: c:zinc_ingots": 1,
+      "**** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!": 1,
+      "The server will make no attempt to authenticate usernames. Beware.": 1,
+      "While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any u": 1,
+      "To change this, set \"online-mode\" to \"true\" in the server.properties file.": 1
+    },
+    "forbidLocations": [
+      [
+        "create:blaze_burner",
+        "10,100,0"
+      ],
+      [
+        "create:blaze_burner",
+        "11,100,0"
+      ],
+      [
+        "create:blaze_burner",
+        "12,100,0"
+      ],
+      [
+        "create:blaze_burner",
+        "13,100,0"
+      ],
+      [
+        "create:blaze_burner",
+        "14,100,0"
+      ],
+      [
+        "create:blaze_burner",
+        "15,100,0"
+      ],
+      [
+        "create:blaze_burner",
+        "6,100,0"
+      ],
+      [
+        "create:blaze_burner",
+        "7,100,0"
+      ],
+      [
+        "create:blaze_burner",
+        "8,100,0"
+      ],
+      [
+        "create:blaze_burner",
+        "9,100,0"
+      ],
+      [
+        "minecraft:stone",
+        "10,100,0"
+      ],
+      [
+        "minecraft:stone",
+        "11,100,0"
+      ],
+      [
+        "minecraft:stone",
+        "12,100,0"
+      ],
+      [
+        "minecraft:stone",
+        "13,100,0"
+      ],
+      [
+        "minecraft:stone",
+        "14,100,0"
+      ],
+      [
+        "minecraft:stone",
+        "15,100,0"
+      ],
+      [
+        "minecraft:stone",
+        "6,100,0"
+      ],
+      [
+        "minecraft:stone",
+        "7,100,0"
+      ],
+      [
+        "minecraft:stone",
+        "8,100,0"
+      ],
+      [
+        "minecraft:stone",
+        "9,100,0"
+      ]
+    ]
+  },
+  "startup": {
+    "cfcJar": {
+      "path": "E:\\mc\\_cfc_test\\server\\mods\\CreateFastSchematicCannon-2.6.3-1.21.1-fabric.jar",
+      "size": 84136,
+      "sha256": "02c4d3cee46765135da918fec31b5e25aacf498abd8a376ad1260810986587f5"
+    },
+    "harnessJar": {
+      "path": "E:\\mc\\_cfc_test\\server\\mods\\cfctest-1.0.0.jar",
+      "size": 22915,
+      "sha256": "17248a671404183a52c770ea78df9dff817d357f9a007f6b694eaee878bf70e9"
+    },
+    "configSha256": "7790a3d0e3408935b8711de0a128bf01f7933ff23e333a9e0ce1fe7e87fd8eac",
+    "configHasBom": false,
+    "logHealth": {
+      "Ticking": 0,
+      "ConcurrentModification": 0,
+      "MixinApplyFailed": 0,
+      "Exception": 0,
+      "ERROR": 0
+    },
+    "logWarnings": [
+      "[14:30:42] [main/WARN]: Warnings were found!",
+      "[14:30:42] [main/WARN]: Reference map 'forgeconfigapiport.common.refmap.json' for forgeconfigapiport.common.mixins.json could not be read. If this is a development environment you can ignore this message",
+      "[14:30:42] [main/WARN]: Error loading class: com/electronwill/nightconfig/core/io/IoUtils (java.lang.ClassNotFoundException: com/electronwill/nightconfig/core/io/IoUtils)",
+      "[14:30:49] [main/WARN]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:item] are present in data pack: c:zinc_ingots",
+      "[14:30:50] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!",
+      "[14:30:50] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.",
+      "[14:30:50] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.",
+      "[14:30:50] [Server thread/WARN]: To change this, set \"online-mode\" to \"true\" in the server.properties file."
+    ],
+    "logErrors": [],
+    "cfcApplied": [
+      "[14:30:47] [main/INFO]: CFC configuration applied: speed=20, maxWork=20ms, tickProtection=true, lazyTick=5, blocks_unbreak=[create:blaze_burner], debug=true, gunpowderCompat=false"
+    ],
+    "forgeConfigPortWatcher": "#Disables File Watcher. Used to automatically update config if its file has been modified.\ndisableConfigWatcher = true\n#A config option mainly for developers. Logs out configuration values that do not have translations when running a client in a development environment.\nlogUntranslatedConfigurationWarnings = true\n#Path to load default configs from, intended for setting global server configs for newly created worlds, but also works when recreating client and common configs.\ndefaultConfigsPath = \"defaultconfigs\"\n",
+    "reloadDefaults": "CFC configuration reloaded.",
+    "defaultValues": {
+      "EnableCannonSpeedUp": "true",
+      "SpeedupPerTick": "20",
+      "MaxCannonWorkMillisPerTick": "20",
+      "EnableCannonTickProtection": "true",
+      "lazyTick": "5",
+      "blocks_unbreak": "[\"create:blaze_burner\"]",
+      "debug": "true",
+      "gunpowder_blocks_compat": "false"
+    }
+  },
+  "ids": {
+    "unknownId": {
+      "reload1": "CFC configuration reloaded.",
+      "reload2": "CFC configuration reloaded.",
+      "fileKeepsEntryAfterReload": true,
+      "fileUnchanged": true,
+      "hasBom": false
+    },
+    "v2_ids_unknown": {
+      "label": "v2_ids_unknown",
+      "outcome": "stopped",
+      "cannon": "0,100,0",
+      "armGameTime": "22364",
+      "startGameTime": "22366",
+      "endGameTime": "22411",
+      "elapsedTicks": "46",
+      "progressTicks": "5",
+      "stoppedElapsed": "6",
+      "wallMillis": "2299",
+      "expectedBlocks": "10",
+      "startPlaced": "0",
+      "peakPlaced": "10",
+      "placedDelta": "10",
+      "blocksPerTick": "2.000",
+      "blocksPerGameSecond": "40.00",
+      "blocksPerRealSecond": "4.35",
+      "rows": "46",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "anchor": "null",
+      "currentTarget": "null",
+      "placed": "0",
+      "toPlace": "0",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "inv": "[1:create:empty_schematic x1]"
+    },
+    "v2_ids_unknown_world": {
+      "stone": 0,
+      "dirt": 10
+    },
+    "invalidIdReload": "Invalid or missing CFC setting: blocks_unbreak",
+    "v2_ids_invalid_kept": {
+      "label": "v2_ids_invalid_kept",
+      "outcome": "stopped",
+      "cannon": "0,100,0",
+      "armGameTime": "22445",
+      "startGameTime": "22447",
+      "endGameTime": "22492",
+      "elapsedTicks": "46",
+      "progressTicks": "5",
+      "stoppedElapsed": "6",
+      "wallMillis": "2292",
+      "expectedBlocks": "10",
+      "startPlaced": "0",
+      "peakPlaced": "10",
+      "placedDelta": "10",
+      "blocksPerTick": "2.000",
+      "blocksPerGameSecond": "40.00",
+      "blocksPerRealSecond": "4.36",
+      "rows": "46",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "anchor": "null",
+      "currentTarget": "null",
+      "placed": "0",
+      "toPlace": "0",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "inv": "[1:create:empty_schematic x1]"
+    },
+    "v2_ids_invalid_kept_world": {
+      "stone": 0,
+      "dirt": 10
+    },
+    "restoreAfterBadId": "restored",
+    "invalidSpeedReload": "Invalid or missing CFC setting: SpeedupPerTick",
+    "v2_ids_bad_speed": {
+      "label": "v2_ids_bad_speed",
+      "outcome": "stopped",
+      "cannon": "0,100,0",
+      "armGameTime": "22527",
+      "startGameTime": "22530",
+      "endGameTime": "22565",
+      "elapsedTicks": "36",
+      "progressTicks": "5",
+      "stoppedElapsed": "6",
+      "wallMillis": "1798",
+      "expectedBlocks": "10",
+      "startPlaced": "0",
+      "peakPlaced": "10",
+      "placedDelta": "10",
+      "blocksPerTick": "2.000",
+      "blocksPerGameSecond": "40.00",
+      "blocksPerRealSecond": "5.56",
+      "rows": "36",
+      "endState": "STOPPED",
+      "endStatus": "finished",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "anchor": "null",
+      "currentTarget": "null",
+      "placed": "0",
+      "toPlace": "0",
+      "flying": "1",
+      "flyingDetail": "[15,100,0:0/15]",
+      "inv": "[1:create:empty_schematic x1]"
+    },
+    "v2_ids_bad_speed_world": {
+      "dirt": 9
+    },
+    "finalReload": "CFC configuration reloaded.",
+    "finalHasBom": false
+  },
+  "range": {
+    "far": {
+      "logLinesDuringWait": 0,
+      "logExcerpt": []
+    },
+    "runningWhileBlocked": {
+      "logLinesDuringWait": 0,
+      "logExcerpt": []
+    },
+    "recoveredByAnchor_world": {
+      "dirt": 10
+    },
+    "afterClear_world": {
+      "dirt": 10
+    },
+    "blockedBench": {
+      "label": "v2_range_blocked",
+      "outcome": "not-ready",
+      "cannon": "0,100,0",
+      "armGameTime": "20489",
+      "startGameTime": "0",
+      "endGameTime": "0",
+      "elapsedTicks": "0",
+      "progressTicks": "0",
+      "stoppedElapsed": "-1",
+      "wallMillis": "0",
+      "expectedBlocks": "0",
+      "startPlaced": "0",
+      "peakPlaced": "0",
+      "placedDelta": "0",
+      "blocksPerTick": "0.000",
+      "blocksPerGameSecond": "0.00",
+      "blocksPerRealSecond": "0.00",
+      "rows": "0",
+      "endState": "STOPPED",
+      "endStatus": "targetOutsideRange",
+      "fuel": "0",
+      "crate": "true",
+      "missingItem": "none",
+      "anchor": "null",
+      "currentTarget": "null",
+      "placed": "0",
+      "toPlace": "0",
+      "flying": "0",
+      "flyingDetail": "[]",
+      "inv": "[0:create:schematic x1]"
+    }
+  }
+}

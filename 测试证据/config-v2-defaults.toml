@@ -1,0 +1,33 @@
+#Enable Blueprint Cannon speed-up.
+#是否启用蓝图加农炮加速。
+EnableCannonSpeedUp = true
+#Virtual ticks run per game tick. Print speed = this value x 20 / Schematicannon Delay.
+#With the default delay of 10, 20 means about 2 blocks per game tick (40 blocks/second).
+#Range: 1 ~ 400.
+#每个游戏刻执行的虚拟刻数；打印速度 = 本值 x 20 / 蓝图加农炮延迟（原版默认10）。范围 1~400。
+# Default: 20
+# Range: 1 ~ 400
+SpeedupPerTick = 20
+#Maximum accelerated cannon work per server tick, in milliseconds. One complete virtual tick may exceed this soft limit.
+#单个蓝图炮每个服务器刻的软时间预算（毫秒）；一个完整虚拟刻可以超过该预算后才停止。范围 1~50。
+# Default: 20
+# Range: 1 ~ 50
+MaxCannonWorkMillisPerTick = 20
+#Enable the per-cannon work budget and slow-server-tick backoff. Does not affect material or fuel protections.
+#启用单炮工作时间预算与服务器卡顿时的自动降速；不影响材料与燃料保护。
+EnableCannonTickProtection = true
+#Retry interval (in game ticks) while the cannon is unable to print. 1 = vanilla behaviour, 5 = suggested.
+#蓝图炮无法打印时的重试间隔（游戏刻）。1 等同原版，建议 5。范围 1~200。
+# Default: 5
+# Range: 1 ~ 200
+lazyTick = 5
+#Blocks in this list will not be broken/replaced by the blueprint cannon (void boiler protection).
+#Example: ["create:blaze_burner"]. Entries must be valid block IDs.
+#列表内的方块不会被蓝图加农炮破坏/替换，可阻止“虚空锅炉”问题。示例：["create:blaze_burner"]。
+blocks_unbreak = ["create:blaze_burner"]
+#Log a message when the cannon tries to break a block protected by blocks_unbreak.
+#蓝图炮尝试破坏受保护方块时是否在日志中提示。
+debug = true
+#Whether supported gunpowder bags (cratedelight:gunpowder_bag) and external gunpowder may refuel the schematicannon.
+#是否允许已兼容的袋装火药（cratedelight:gunpowder_bag）及相邻容器中的火药为蓝图炮补充燃料。
+gunpowder_blocks_compat = false

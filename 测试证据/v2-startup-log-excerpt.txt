@@ -1,0 +1,95 @@
+Loading Minecraft 1.21.1 with Fabric Loader 0.19.5
+[14:30:42] [main/WARN]: Warnings were found!
+ - 模组 'Forge Config API Port' (forgeconfigapiport) 21.1.6 建议安装 modmenu 的 任意版本，但没有安装它！
+	 - 为了最佳体验，您应该安装 modmenu 的 任意版本。
+[14:30:42] [main/INFO]: Loading 53 mods:
+	- architectury 13.0.12
+	- cfctest 1.0.0
+	- create 6.0.10.10+1.21.1
+	   |-- com_electronwill_night-config_core 3.8.0
+	   |-- com_electronwill_night-config_toml 3.8.0
+	   |-- milk 1.5.0
+	   |-- porting_lib_ufo 2.7.0
+	   |    \-- commons-logging_commons-logging 1.3.3
+	   \-- registrate-fabric 1.6.0
+	- createfastschematiccannon 2.6.3-1.21.1-fabric
+	- fabric-api 0.116.19+1.21.1
+	   |-- fabric-api-base 0.4.42+6573ed8c19
+	   |-- fabric-api-lookup-api-v1 1.6.72+7b3d111d19
+	   |-- fabric-biome-api-v1 13.0.31+d527f9fd19
+	   |-- fabric-block-api-v1 1.1.0+0bc3503219
+	   |-- fabric-block-view-api-v2 1.0.11+ebb2264e19
+	   |-- fabric-command-api-v1 1.2.49+f71b366f19
+	   |-- fabric-command-api-v2 2.2.28+6ced4dd919
+	   |-- fabric-commands-v0 0.2.66+df3654b319
+	   |-- fabric-content-registries-v0 8.0.20+b559734419
+	   |-- fabric-convention-tags-v1 2.1.7+7f945d5b19
+	   |-- fabric-convention-tags-v2 2.12.0+c3656daa19
+	   |-- fabric-crash-report-info-v1 0.2.29+0af3f5a719
+	   |-- fabric-data-attachment-api-v1 1.4.8+5b36e0f719
+	   |-- fabric-data-generation-api-v1 20.3.2+7439032a19
+	   |-- fabric-dimensions-v1 4.0.1+65213ef819
+	   |-- fabric-entity-events-v1 1.8.0+2b27e0a419
+	   |-- fabric-events-interaction-v0 0.7.14+ba9dae0619
+	   |-- fabric-game-rule-api-v1 1.0.53+6ced4dd919
+	   |-- fabric-item-api-v1 11.3.1+467044f319
+	   |-- fabric-item-group-api-v1 4.1.8+def88e3a19
+	   |-- fabric-lifecycle-events-v1 2.6.0+0865547519
+	   |-- fabric-loot-api-v2 3.0.16+3f89f5a519
+	   |-- fabric-loot-api-v3 1.0.4+3f89f5a519
+	   |-- fabric-message-api-v1 6.0.14+8aaf3aca19
+	   |-- fabric-networking-api-v1 4.3.1+d30f6a7919
+	   |-- fabric-object-builder-api-v1 15.2.2+40875a9319
+	   |-- fabric-particles-v1 4.0.2+6573ed8c19
+	   |-- fabric-recipe-api-v1 5.0.16+2475392c19
+	   |-- fabric-registry-sync-v0 5.3.2+e3eddc2119
+	   |-- fabric-rendering-data-attachment-v1 0.3.49+73761d2e19
+	   |-- fabric-rendering-fluids-v1 3.1.6+1daea21519
+	   |-- fabric-resource-conditions-api-v1 4.4.0+7439032a19
+	   |-- fabric-resource-loader-v0 1.3.2+c57a902519
+	   |-- fabric-screen-handler-api-v1 1.3.91+b559734419
+	   |-- fabric-tag-api-v1 1.3.1+1eb36c0719
+	   |-- fabric-transfer-api-v1 5.4.5+9eaf054019
+	   \-- fabric-transitive-access-wideners-v1 6.2.0+45b9699719
+	- fabricloader 0.19.5
+	   \-- mixinextras 0.5.5
+	- forgeconfigapiport 21.1.6
+	   |-- com_electronwill_night-config_core 3.8.0
+	   \-- com_electronwill_night-config_toml 3.8.0
+	- java 21
+	- minecraft 1.21.1
+[14:30:42] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/E:/mc/.minecraft/libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[14:30:42] [main/WARN]: Reference map 'forgeconfigapiport.common.refmap.json' for forgeconfigapiport.common.mixins.json could not be read. If this is a development environment you can ignore this message
+[14:30:42] [main/WARN]: Error loading class: com/electronwill/nightconfig/core/io/IoUtils (java.lang.ClassNotFoundException: com/electronwill/nightconfig/core/io/IoUtils)
+[14:30:42] [main/INFO]: [Create Reforged] No official Create assets found locally. Player will be redirected to official CurseForge page.
+[14:30:42] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[14:30:46] [main/INFO]: [cfctest] harness initialized: modId=cfctest gameDir=E:\mc\_cfc_test\server
+[14:30:46] [main/INFO]: >>> INITIALIZING CREATE MOD ON FABRIC 1.21.1 <<<
+[14:30:47] [main/INFO]: CFC configuration applied: speed=20, maxWork=20ms, tickProtection=true, lazyTick=5, blocks_unbreak=[create:blaze_burner], debug=true, gunpowderCompat=false
+[14:30:47] [main/INFO]: Create: Fast Schematic Cannon (Fabric 1.21.1 port) initialized; speed multiplier: 20
+[14:30:48] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[14:30:49] [main/INFO]: Loaded 2539 recipes
+[14:30:49] [main/INFO]: Loaded 2500 advancements
+[14:30:49] [main/WARN]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:item] are present in data pack: c:zinc_ingots
+[14:30:50] [main/INFO]: Applied 111 biome modifications to 58 of 64 new biomes in 10.51 ms
+[14:30:50] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[14:30:50] [Server thread/INFO]: Loading properties
+[14:30:50] [Server thread/INFO]: Default game type: SURVIVAL
+[14:30:50] [Server thread/INFO]: Generating keypair
+[14:30:50] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25590
+[14:30:50] [Server thread/INFO]: Using default channel type
+[14:30:50] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[14:30:50] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[14:30:50] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[14:30:50] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[14:30:50] [Server thread/INFO]: Preparing level "world-cfc"
+[14:30:50] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[14:30:51] [Worker-Main-8/INFO]: Preparing spawn area: 0%
+[14:30:51] [Server thread/INFO]: Time elapsed: 320 ms
+[14:30:51] [Server thread/INFO]: Done (0.706s)! For help, type "help"
+[14:30:51] [Server thread/INFO]: Starting remote control listener
+[14:30:51] [Server thread/INFO]: Thread RCON Listener started
+[14:30:51] [Server thread/INFO]: RCON running on 127.0.0.1:25592
+[14:30:51] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:30:51] [Server thread/INFO]: [cfctest] PONG harness=cfctest gameTime=19590
+[14:30:51] [RCON Client /127.0.0.1 #2/INFO]: Thread RCON Client /127.0.0.1 shutting dow

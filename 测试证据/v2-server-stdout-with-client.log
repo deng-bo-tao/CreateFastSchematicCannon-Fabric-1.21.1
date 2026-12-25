@@ -1,0 +1,546 @@
+[14:30:41] [main/INFO]: Loading Minecraft 1.21.1 with Fabric Loader 0.19.5
+[14:30:42] [main/WARN]: Warnings were found!
+ - 模组 'Forge Config API Port' (forgeconfigapiport) 21.1.6 建议安装 modmenu 的 任意版本，但没有安装它！
+	 - 为了最佳体验，您应该安装 modmenu 的 任意版本。
+[14:30:42] [main/INFO]: Loading 53 mods:
+	- architectury 13.0.12
+	- cfctest 1.0.0
+	- create 6.0.10.10+1.21.1
+	   |-- com_electronwill_night-config_core 3.8.0
+	   |-- com_electronwill_night-config_toml 3.8.0
+	   |-- milk 1.5.0
+	   |-- porting_lib_ufo 2.7.0
+	   |    \-- commons-logging_commons-logging 1.3.3
+	   \-- registrate-fabric 1.6.0
+	- createfastschematiccannon 2.6.3-1.21.1-fabric
+	- fabric-api 0.116.19+1.21.1
+	   |-- fabric-api-base 0.4.42+6573ed8c19
+	   |-- fabric-api-lookup-api-v1 1.6.72+7b3d111d19
+	   |-- fabric-biome-api-v1 13.0.31+d527f9fd19
+	   |-- fabric-block-api-v1 1.1.0+0bc3503219
+	   |-- fabric-block-view-api-v2 1.0.11+ebb2264e19
+	   |-- fabric-command-api-v1 1.2.49+f71b366f19
+	   |-- fabric-command-api-v2 2.2.28+6ced4dd919
+	   |-- fabric-commands-v0 0.2.66+df3654b319
+	   |-- fabric-content-registries-v0 8.0.20+b559734419
+	   |-- fabric-convention-tags-v1 2.1.7+7f945d5b19
+	   |-- fabric-convention-tags-v2 2.12.0+c3656daa19
+	   |-- fabric-crash-report-info-v1 0.2.29+0af3f5a719
+	   |-- fabric-data-attachment-api-v1 1.4.8+5b36e0f719
+	   |-- fabric-data-generation-api-v1 20.3.2+7439032a19
+	   |-- fabric-dimensions-v1 4.0.1+65213ef819
+	   |-- fabric-entity-events-v1 1.8.0+2b27e0a419
+	   |-- fabric-events-interaction-v0 0.7.14+ba9dae0619
+	   |-- fabric-game-rule-api-v1 1.0.53+6ced4dd919
+	   |-- fabric-item-api-v1 11.3.1+467044f319
+	   |-- fabric-item-group-api-v1 4.1.8+def88e3a19
+	   |-- fabric-lifecycle-events-v1 2.6.0+0865547519
+	   |-- fabric-loot-api-v2 3.0.16+3f89f5a519
+	   |-- fabric-loot-api-v3 1.0.4+3f89f5a519
+	   |-- fabric-message-api-v1 6.0.14+8aaf3aca19
+	   |-- fabric-networking-api-v1 4.3.1+d30f6a7919
+	   |-- fabric-object-builder-api-v1 15.2.2+40875a9319
+	   |-- fabric-particles-v1 4.0.2+6573ed8c19
+	   |-- fabric-recipe-api-v1 5.0.16+2475392c19
+	   |-- fabric-registry-sync-v0 5.3.2+e3eddc2119
+	   |-- fabric-rendering-data-attachment-v1 0.3.49+73761d2e19
+	   |-- fabric-rendering-fluids-v1 3.1.6+1daea21519
+	   |-- fabric-resource-conditions-api-v1 4.4.0+7439032a19
+	   |-- fabric-resource-loader-v0 1.3.2+c57a902519
+	   |-- fabric-screen-handler-api-v1 1.3.91+b559734419
+	   |-- fabric-tag-api-v1 1.3.1+1eb36c0719
+	   |-- fabric-transfer-api-v1 5.4.5+9eaf054019
+	   \-- fabric-transitive-access-wideners-v1 6.2.0+45b9699719
+	- fabricloader 0.19.5
+	   \-- mixinextras 0.5.5
+	- forgeconfigapiport 21.1.6
+	   |-- com_electronwill_night-config_core 3.8.0
+	   \-- com_electronwill_night-config_toml 3.8.0
+	- java 21
+	- minecraft 1.21.1
+[14:30:42] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/E:/mc/.minecraft/libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[14:30:42] [main/WARN]: Reference map 'forgeconfigapiport.common.refmap.json' for forgeconfigapiport.common.mixins.json could not be read. If this is a development environment you can ignore this message
+[14:30:42] [main/WARN]: Error loading class: com/electronwill/nightconfig/core/io/IoUtils (java.lang.ClassNotFoundException: com/electronwill/nightconfig/core/io/IoUtils)
+[14:30:42] [main/INFO]: [Create Reforged] No official Create assets found locally. Player will be redirected to official CurseForge page.
+[14:30:42] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[14:30:46] [main/INFO]: [cfctest] harness initialized: modId=cfctest gameDir=E:\mc\_cfc_test\server
+[14:30:46] [main/INFO]: >>> INITIALIZING CREATE MOD ON FABRIC 1.21.1 <<<
+[14:30:47] [main/INFO]: CFC configuration applied: speed=20, maxWork=20ms, tickProtection=true, lazyTick=5, blocks_unbreak=[create:blaze_burner], debug=true, gunpowderCompat=false
+[14:30:47] [main/INFO]: Create: Fast Schematic Cannon (Fabric 1.21.1 port) initialized; speed multiplier: 20
+[14:30:48] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[14:30:49] [main/INFO]: Loaded 2539 recipes
+[14:30:49] [main/INFO]: Loaded 2500 advancements
+[14:30:49] [main/WARN]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:item] are present in data pack: c:zinc_ingots
+[14:30:50] [main/INFO]: Applied 111 biome modifications to 58 of 64 new biomes in 10.51 ms
+[14:30:50] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[14:30:50] [Server thread/INFO]: Loading properties
+[14:30:50] [Server thread/INFO]: Default game type: SURVIVAL
+[14:30:50] [Server thread/INFO]: Generating keypair
+[14:30:50] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25590
+[14:30:50] [Server thread/INFO]: Using default channel type
+[14:30:50] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[14:30:50] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[14:30:50] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[14:30:50] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[14:30:50] [Server thread/INFO]: Preparing level "world-cfc"
+[14:30:50] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[14:30:51] [Worker-Main-8/INFO]: Preparing spawn area: 0%
+[14:30:51] [Server thread/INFO]: Time elapsed: 320 ms
+[14:30:51] [Server thread/INFO]: Done (0.706s)! For help, type "help"
+[14:30:51] [Server thread/INFO]: Starting remote control listener
+[14:30:51] [Server thread/INFO]: Thread RCON Listener started
+[14:30:51] [Server thread/INFO]: RCON running on 127.0.0.1:25592
+[14:30:51] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:30:51] [Server thread/INFO]: [cfctest] PONG harness=cfctest gameTime=19590
+[14:30:51] [RCON Client /127.0.0.1 #2/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:30:51] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:30:51] [Server thread/INFO]: [cfctest] PONG harness=cfctest gameTime=19602
+[14:30:52] [RCON Client /127.0.0.1 #3/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:31:22] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:31:22] [RCON Client /127.0.0.1 #4/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:31:22] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:31:23] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:31:23] [Server thread/INFO]: [cfctest] SETUP name=v2_range_far file=v2_range_far.nbt size=10x1x1 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:31:23] [Server thread/INFO]: [cfctest] SETUP ok name=v2_range_far file=v2_range_far.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:31:23] [Server thread/INFO]: [cfctest] ANCHOR cannon=0,100,0 anchor=400,100,0 (slot0 SCHEMATIC_DATA.Anchor rewritten, printer/state reset to STOPPED/idle)
+[14:31:25] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=20274 state=STOPPED status=targetOutsideRange placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:31:25] [Server thread/INFO]: [cfctest] CFCSTATE cannon=0,100,0 IsNotLoad=true blockedBlueprint=create:schematicx1 MissingTick=true MissingCount=6 lagThrottled=false
+[14:31:26] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=0 total=10
+[14:31:26] [Server thread/INFO]: [cfctest] SETSTATE pos=0,100,0 state=RUNNING
+[14:31:28] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=20327 state=STOPPED status=targetOutsideRange placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:31:28] [Server thread/INFO]: [cfctest] CFCSTATE cannon=0,100,0 IsNotLoad=true blockedBlueprint=create:schematicx1 MissingTick=true MissingCount=3 lagThrottled=false
+[14:31:28] [Server thread/INFO]: [cfctest] ANCHOR cannon=0,100,0 anchor=6,100,0 (slot0 SCHEMATIC_DATA.Anchor rewritten, printer/state reset to STOPPED/idle)
+[14:31:30] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=20366 state=PAUSED status=ready placed=0 toPlace=10 fuel=0 crate=true printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=5,100,0 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:31:30] [Server thread/INFO]: [cfctest] CFCSTATE cannon=0,100,0 IsNotLoad=false blockedBlueprint=empty MissingTick=false MissingCount=0 lagThrottled=false
+[14:31:30] [Server thread/INFO]: [cfctest] BENCH armed label=v2_range_recovered cannon=0,100,0 gameTime=20376 maxTicks=100 pauseGrace=30 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:31:30] [Server thread/INFO]: [cfctest] BENCH armed label=v2_range_recovered cannon=0,100,0 gameTime=20376 maxTicks=100 pauseGrace=30 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:31:30] [Server thread/INFO]: [cfctest] BENCH v2_range_recovered startRequested armGameTime=20376 startGameTime=20378 blocksToPlace=10 blocksPlaced=0
+[14:31:33] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_range_recovered outcome=stopped cannon=0,100,0 armGameTime=20376 startGameTime=20378 endGameTime=20423 elapsedTicks=46 progressTicks=5 stoppedElapsed=6 wallMillis=2300 expectedBlocks=10 startPlaced=0 peakPlaced=10 placedDelta=10 blocksPerTick=2.000 blocksPerGameSecond=40.00 blocksPerRealSecond=4.35 rows=46 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:31:33] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=10 total=10
+[14:31:33] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:31:33] [Server thread/INFO]: [cfctest] SETUP name=v2_range_far2 file=v2_range_far2.nbt size=10x1x1 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:31:33] [Server thread/INFO]: [cfctest] SETUP ok name=v2_range_far2 file=v2_range_far2.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:31:33] [Server thread/INFO]: [cfctest] ANCHOR cannon=0,100,0 anchor=400,100,0 (slot0 SCHEMATIC_DATA.Anchor rewritten, printer/state reset to STOPPED/idle)
+[14:31:35] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=20479 state=STOPPED status=targetOutsideRange placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:31:36] [Server thread/INFO]: [cfctest] CFCSTATE cannon=0,100,0 IsNotLoad=true blockedBlueprint=create:schematicx1 MissingTick=true MissingCount=6 lagThrottled=false
+[14:31:36] [Server thread/INFO]: [cfctest] BENCH armed label=v2_range_blocked cannon=0,100,0 gameTime=20489 maxTicks=40 pauseGrace=20 settleTicks=0 maxArmTicks=40 state=STOPPED
+[14:31:36] [Server thread/INFO]: [cfctest] BENCH armed label=v2_range_blocked cannon=0,100,0 gameTime=20489 maxTicks=40 pauseGrace=20 settleTicks=0 maxArmTicks=40 state=STOPPED
+[14:31:38] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_range_blocked outcome=not-ready cannon=0,100,0 armGameTime=20489 startGameTime=0 endGameTime=0 elapsedTicks=0 progressTicks=0 stoppedElapsed=-1 wallMillis=0 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=0 endState=STOPPED endStatus=targetOutsideRange fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:31:38] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=20529 state=STOPPED status=targetOutsideRange placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:31:38] [Server thread/INFO]: [cfctest] CFCSTATE cannon=0,100,0 IsNotLoad=true blockedBlueprint=create:schematicx1 MissingTick=true MissingCount=0 lagThrottled=false
+[14:31:38] [Server thread/INFO]: [cfctest] CLEARBLUEPRINT cannon=0,100,0 slot0=empty inv=[empty]
+[14:31:40] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=20569 state=STOPPED status=targetOutsideRange placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[empty]
+[14:31:40] [Server thread/INFO]: [cfctest] CFCSTATE cannon=0,100,0 IsNotLoad=false blockedBlueprint=empty MissingTick=true MissingCount=5 lagThrottled=false
+[14:31:40] [Server thread/INFO]: [cfctest] SETUP name=v2_range_after_clear file=v2_range_after_clear.nbt size=10x1x1 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:31:40] [Server thread/INFO]: [cfctest] SETUP ok name=v2_range_after_clear file=v2_range_after_clear.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:31:42] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=20608 state=PAUSED status=ready placed=0 toPlace=10 fuel=0 crate=true printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=5,100,0 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:31:42] [Server thread/INFO]: [cfctest] CFCSTATE cannon=0,100,0 IsNotLoad=false blockedBlueprint=empty MissingTick=false MissingCount=0 lagThrottled=false
+[14:31:42] [Server thread/INFO]: [cfctest] BENCH armed label=v2_range_after_clear cannon=0,100,0 gameTime=20619 maxTicks=100 pauseGrace=30 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:31:42] [Server thread/INFO]: [cfctest] BENCH armed label=v2_range_after_clear cannon=0,100,0 gameTime=20619 maxTicks=100 pauseGrace=30 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:31:42] [Server thread/INFO]: [cfctest] BENCH v2_range_after_clear startRequested armGameTime=20619 startGameTime=20621 blocksToPlace=10 blocksPlaced=0
+[14:31:45] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_range_after_clear outcome=stopped cannon=0,100,0 armGameTime=20619 startGameTime=20621 endGameTime=20666 elapsedTicks=46 progressTicks=5 stoppedElapsed=6 wallMillis=2300 expectedBlocks=10 startPlaced=0 peakPlaced=10 placedDelta=10 blocksPerTick=2.000 blocksPerGameSecond=40.00 blocksPerRealSecond=4.35 rows=46 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:31:45] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=10 total=10
+[14:31:45] [RCON Client /127.0.0.1 #5/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:31:53] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:31:54] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:31:54] [Server thread/INFO]: [cfctest] FILL from=6,100,0 size=10x1x1 block=create:blaze_burner set=10
+[14:31:54] [Server thread/INFO]: [cfctest] SETUP name=v2_burner_prot file=v2_burner_prot.nbt size=10x1x1 pattern=dirt attach=creative fuelSlot=0 replaceBE=true cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:31:54] [Server thread/INFO]: [cfctest] SETUP ok name=v2_burner_prot file=v2_burner_prot.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=true cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:31:55] [Server thread/INFO]: [cfctest] BENCH armed label=v2_burner_prot cannon=0,100,0 gameTime=20863 maxTicks=150 pauseGrace=25 settleTicks=20 maxArmTicks=200 state=STOPPED
+[14:31:55] [Server thread/INFO]: [cfctest] BENCH armed label=v2_burner_prot cannon=0,100,0 gameTime=20863 maxTicks=150 pauseGrace=25 settleTicks=20 maxArmTicks=200 state=STOPPED
+[14:31:55] [Server thread/INFO]: [cfctest] BENCH v2_burner_prot startRequested armGameTime=20863 startGameTime=20865 blocksToPlace=0 blocksPlaced=0
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [6,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [7,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [8,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [9,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [10,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [11,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [12,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [13,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [14,100,0] is forbid by CFC
+[14:31:55] [Server thread/INFO]: Block [create:blaze_burner] in [15,100,0] is forbid by CFC
+[14:31:56] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_burner_prot outcome=stopped cannon=0,100,0 armGameTime=20863 startGameTime=20865 endGameTime=20885 elapsedTicks=21 progressTicks=21 stoppedElapsed=1 wallMillis=1048 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=21 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:31:56] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=20888 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:31:56] [Server thread/INFO]: [cfctest] CFCSTATE cannon=0,100,0 IsNotLoad=false blockedBlueprint=empty MissingTick=true MissingCount=0 lagThrottled=false
+[14:31:56] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=create:blaze_burner count=10 total=10
+[14:31:57] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=0 total=10
+[14:31:57] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:31:57] [Server thread/INFO]: [cfctest] FILL from=6,100,0 size=10x1x1 block=create:blaze_burner set=10
+[14:31:57] [Server thread/INFO]: [cfctest] SETUP name=v2_burner_mat file=v2_burner_mat.nbt size=10x1x1 pattern=dirt attach=chest fuelSlot=64 replaceBE=true cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:31:57] [Server thread/INFO]: [cfctest] SETUP ok name=v2_burner_mat file=v2_burner_mat.nbt size=10x1x1 pattern=dirt attach=chest@1,100,0 fuelSlot=64 replaceBE=true cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:31:58] [Server thread/INFO]: [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=10;minecraft:gunpowder=64 contents=[0:minecraft:dirt x10; 1:minecraft:gunpowder x64]
+[14:31:58] [Server thread/INFO]: [cfctest] SETFUEL cannon=0,100,0 remainingFuel=400 inv=[0:create:schematic x1; 4:minecraft:gunpowder x63]
+[14:31:58] [Server thread/INFO]: [cfctest] BENCH armed label=v2_burner_mat cannon=0,100,0 gameTime=20935 maxTicks=150 pauseGrace=25 settleTicks=20 maxArmTicks=200 state=PAUSED
+[14:31:58] [Server thread/INFO]: [cfctest] BENCH armed label=v2_burner_mat cannon=0,100,0 gameTime=20935 maxTicks=150 pauseGrace=25 settleTicks=20 maxArmTicks=200 state=PAUSED
+[14:31:58] [Server thread/INFO]: [cfctest] BENCH v2_burner_mat startRequested armGameTime=20935 startGameTime=20937 blocksToPlace=0 blocksPlaced=0
+[14:31:58] [Server thread/INFO]: Block [create:blaze_burner] in [6,100,0] is forbid by CFC
+[14:31:58] [Server thread/INFO]: Block [create:blaze_burner] in [7,100,0] is forbid by CFC
+[14:31:58] [Server thread/INFO]: Block [create:blaze_burner] in [8,100,0] is forbid by CFC
+[14:31:58] [Server thread/INFO]: Block [create:blaze_burner] in [9,100,0] is forbid by CFC
+[14:31:58] [Server thread/INFO]: Block [create:blaze_burner] in [10,100,0] is forbid by CFC
+[14:31:58] [Server thread/INFO]: Block [create:blaze_burner] in [11,100,0] is forbid by CFC
+[14:31:58] [Server thread/INFO]: Block [create:blaze_burner] in [12,100,0] is forbid by CFC
+[14:31:58] [Server thread/INFO]: Block [create:blaze_burner] in [13,100,0] is forbid by CFC
+[14:31:58] [Server thread/INFO]: Block [create:blaze_burner] in [14,100,0] is forbid by CFC
+[14:31:58] [Server thread/INFO]: Block [create:blaze_burner] in [15,100,0] is forbid by CFC
+[14:31:59] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_burner_mat outcome=stopped cannon=0,100,0 armGameTime=20935 startGameTime=20937 endGameTime=20957 elapsedTicks=21 progressTicks=21 stoppedElapsed=1 wallMillis=1050 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=21 endState=STOPPED endStatus=finished fuel=400 crate=false missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+[14:31:59] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=20961 state=STOPPED status=finished placed=0 toPlace=0 fuel=400 crate=false printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+[14:32:00] [Server thread/INFO]: [cfctest] DUMPCHEST pos=1,100,0 contents=[0:minecraft:dirt x10; 1:minecraft:gunpowder x64]
+[14:32:00] [Server thread/INFO]: [cfctest] DUMPINV pos=0,100,0 contents=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+[14:32:00] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=create:blaze_burner count=10 total=10
+[14:32:00] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=0 total=10
+[14:32:01] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:32:01] [Server thread/INFO]: [cfctest] FILL from=6,100,0 size=10x1x1 block=create:blaze_burner set=10
+[14:32:01] [Server thread/INFO]: [cfctest] SETUP name=v2_burner_clear file=v2_burner_clear.nbt size=10x1x1 pattern=dirt attach=chest fuelSlot=64 replaceBE=true cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:32:01] [Server thread/INFO]: [cfctest] SETUP ok name=v2_burner_clear file=v2_burner_clear.nbt size=10x1x1 pattern=dirt attach=chest@1,100,0 fuelSlot=64 replaceBE=true cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:32:02] [Server thread/INFO]: [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=10;minecraft:gunpowder=64 contents=[0:minecraft:dirt x10; 1:minecraft:gunpowder x64]
+[14:32:02] [Server thread/INFO]: [cfctest] SETFUEL cannon=0,100,0 remainingFuel=400 inv=[0:create:schematic x1; 4:minecraft:gunpowder x63]
+[14:32:02] [Server thread/INFO]: [cfctest] BENCH armed label=v2_burner_clear cannon=0,100,0 gameTime=21018 maxTicks=200 pauseGrace=25 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:32:02] [Server thread/INFO]: [cfctest] BENCH armed label=v2_burner_clear cannon=0,100,0 gameTime=21018 maxTicks=200 pauseGrace=25 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:32:02] [Server thread/INFO]: [cfctest] BENCH v2_burner_clear startRequested armGameTime=21018 startGameTime=21020 blocksToPlace=10 blocksPlaced=0
+[14:32:05] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_burner_clear outcome=stopped cannon=0,100,0 armGameTime=21018 startGameTime=21020 endGameTime=21065 elapsedTicks=46 progressTicks=5 stoppedElapsed=6 wallMillis=2301 expectedBlocks=10 startPlaced=0 peakPlaced=10 placedDelta=10 blocksPerTick=2.000 blocksPerGameSecond=40.00 blocksPerRealSecond=4.35 rows=46 endState=STOPPED endStatus=finished fuel=390 crate=false missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+[14:32:05] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=21068 state=STOPPED status=finished placed=0 toPlace=0 fuel=390 crate=false printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+[14:32:05] [Server thread/INFO]: [cfctest] DUMPCHEST pos=1,100,0 contents=[1:minecraft:gunpowder x64]
+[14:32:05] [Server thread/INFO]: [cfctest] DUMPINV pos=0,100,0 contents=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+[14:32:06] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=create:blaze_burner count=0 total=10
+[14:32:06] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=10 total=10
+[14:32:06] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:32:07] [Server thread/INFO]: [cfctest] FILL from=6,100,0 size=10x1x1 block=minecraft:stone set=10
+[14:32:07] [Server thread/INFO]: [cfctest] SETUP name=v2_stone_prot file=v2_stone_prot.nbt size=10x1x1 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:32:07] [Server thread/INFO]: [cfctest] SETUP ok name=v2_stone_prot file=v2_stone_prot.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:32:07] [Server thread/INFO]: [cfctest] BENCH armed label=v2_stone_prot cannon=0,100,0 gameTime=21114 maxTicks=150 pauseGrace=25 settleTicks=20 maxArmTicks=200 state=STOPPED
+[14:32:07] [Server thread/INFO]: [cfctest] BENCH armed label=v2_stone_prot cannon=0,100,0 gameTime=21114 maxTicks=150 pauseGrace=25 settleTicks=20 maxArmTicks=200 state=STOPPED
+[14:32:07] [Server thread/INFO]: [cfctest] BENCH v2_stone_prot startRequested armGameTime=21114 startGameTime=21117 blocksToPlace=0 blocksPlaced=0
+[14:32:07] [Server thread/INFO]: Block [minecraft:stone] in [6,100,0] is forbid by CFC
+[14:32:07] [Server thread/INFO]: Block [minecraft:stone] in [7,100,0] is forbid by CFC
+[14:32:07] [Server thread/INFO]: Block [minecraft:stone] in [8,100,0] is forbid by CFC
+[14:32:07] [Server thread/INFO]: Block [minecraft:stone] in [9,100,0] is forbid by CFC
+[14:32:07] [Server thread/INFO]: Block [minecraft:stone] in [10,100,0] is forbid by CFC
+[14:32:07] [Server thread/INFO]: Block [minecraft:stone] in [11,100,0] is forbid by CFC
+[14:32:07] [Server thread/INFO]: Block [minecraft:stone] in [12,100,0] is forbid by CFC
+[14:32:07] [Server thread/INFO]: Block [minecraft:stone] in [13,100,0] is forbid by CFC
+[14:32:07] [Server thread/INFO]: Block [minecraft:stone] in [14,100,0] is forbid by CFC
+[14:32:07] [Server thread/INFO]: Block [minecraft:stone] in [15,100,0] is forbid by CFC
+[14:32:08] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_stone_prot outcome=stopped cannon=0,100,0 armGameTime=21114 startGameTime=21117 endGameTime=21137 elapsedTicks=21 progressTicks=21 stoppedElapsed=1 wallMillis=1049 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=21 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:32:08] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=21140 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:32:09] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:stone count=10 total=10
+[14:32:09] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=0 total=10
+[14:32:09] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:32:10] [Server thread/INFO]: [cfctest] FILL from=6,100,0 size=10x1x1 block=minecraft:stone set=10
+[14:32:10] [Server thread/INFO]: [cfctest] SETUP name=v2_stone_clear file=v2_stone_clear.nbt size=10x1x1 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:32:10] [Server thread/INFO]: [cfctest] SETUP ok name=v2_stone_clear file=v2_stone_clear.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:32:10] [Server thread/INFO]: [cfctest] BENCH armed label=v2_stone_clear cannon=0,100,0 gameTime=21176 maxTicks=120 pauseGrace=25 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:32:10] [Server thread/INFO]: [cfctest] BENCH armed label=v2_stone_clear cannon=0,100,0 gameTime=21176 maxTicks=120 pauseGrace=25 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:32:10] [Server thread/INFO]: [cfctest] BENCH v2_stone_clear startRequested armGameTime=21176 startGameTime=21178 blocksToPlace=10 blocksPlaced=0
+[14:32:13] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_stone_clear outcome=stopped cannon=0,100,0 armGameTime=21176 startGameTime=21178 endGameTime=21223 elapsedTicks=46 progressTicks=5 stoppedElapsed=6 wallMillis=2300 expectedBlocks=10 startPlaced=0 peakPlaced=10 placedDelta=10 blocksPerTick=2.000 blocksPerGameSecond=40.00 blocksPerRealSecond=4.35 rows=46 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:32:13] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=21226 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:32:13] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:stone count=0 total=10
+[14:32:13] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=10 total=10
+[14:32:14] [RCON Client /127.0.0.1 #6/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:32:47] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:32:47] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:32:48] [Server thread/INFO]: [cfctest] FILL from=6,100,0 size=10x1x1 block=create:blaze_burner set=10
+[14:32:48] [Server thread/INFO]: [cfctest] SETUP name=v2_burner_mat2 file=v2_burner_mat2.nbt size=10x1x1 pattern=dirt attach=chest fuelSlot=64 replaceBE=true cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:32:48] [Server thread/INFO]: [cfctest] SETUP ok name=v2_burner_mat2 file=v2_burner_mat2.nbt size=10x1x1 pattern=dirt attach=chest@1,100,0 fuelSlot=64 replaceBE=true cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:32:48] [Server thread/INFO]: [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=10;minecraft:gunpowder=64 contents=[0:minecraft:dirt x10; 1:minecraft:gunpowder x64]
+[14:32:50] [Server thread/INFO]: [cfctest] GIVEFUEL pos=0,100,0 slot4=64 inv=[0:create:schematic x1; 4:minecraft:gunpowder x64]
+[14:32:50] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=21978 state=PAUSED status=ready placed=0 toPlace=0 fuel=400 crate=false printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=5,100,0 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1; 4:minecraft:gunpowder x64]
+[14:32:51] [Server thread/INFO]: [cfctest] BENCH armed label=v2_burner_mat2 cannon=0,100,0 gameTime=21984 maxTicks=150 pauseGrace=25 settleTicks=20 maxArmTicks=200 state=PAUSED
+[14:32:51] [Server thread/INFO]: [cfctest] BENCH armed label=v2_burner_mat2 cannon=0,100,0 gameTime=21984 maxTicks=150 pauseGrace=25 settleTicks=20 maxArmTicks=200 state=PAUSED
+[14:32:51] [Server thread/INFO]: [cfctest] BENCH v2_burner_mat2 startRequested armGameTime=21984 startGameTime=21986 blocksToPlace=0 blocksPlaced=0
+[14:32:51] [Server thread/INFO]: Block [create:blaze_burner] in [6,100,0] is forbid by CFC
+[14:32:51] [Server thread/INFO]: Block [create:blaze_burner] in [7,100,0] is forbid by CFC
+[14:32:51] [Server thread/INFO]: Block [create:blaze_burner] in [8,100,0] is forbid by CFC
+[14:32:51] [Server thread/INFO]: Block [create:blaze_burner] in [9,100,0] is forbid by CFC
+[14:32:51] [Server thread/INFO]: Block [create:blaze_burner] in [10,100,0] is forbid by CFC
+[14:32:51] [Server thread/INFO]: Block [create:blaze_burner] in [11,100,0] is forbid by CFC
+[14:32:51] [Server thread/INFO]: Block [create:blaze_burner] in [12,100,0] is forbid by CFC
+[14:32:51] [Server thread/INFO]: Block [create:blaze_burner] in [13,100,0] is forbid by CFC
+[14:32:51] [Server thread/INFO]: Block [create:blaze_burner] in [14,100,0] is forbid by CFC
+[14:32:51] [Server thread/INFO]: Block [create:blaze_burner] in [15,100,0] is forbid by CFC
+[14:32:52] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_burner_mat2 outcome=stopped cannon=0,100,0 armGameTime=21984 startGameTime=21986 endGameTime=22006 elapsedTicks=21 progressTicks=21 stoppedElapsed=1 wallMillis=1049 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=21 endState=STOPPED endStatus=finished fuel=400 crate=false missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x64]
+[14:32:52] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=22009 state=STOPPED status=finished placed=0 toPlace=0 fuel=400 crate=false printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x64]
+[14:32:52] [Server thread/INFO]: [cfctest] DUMPCHEST pos=1,100,0 contents=[0:minecraft:dirt x10; 1:minecraft:gunpowder x64]
+[14:32:52] [Server thread/INFO]: [cfctest] DUMPINV pos=0,100,0 contents=[1:create:empty_schematic x1; 4:minecraft:gunpowder x64]
+[14:32:53] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=create:blaze_burner count=10 total=10
+[14:32:53] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=0 total=10
+[14:32:53] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:32:54] [Server thread/INFO]: [cfctest] FILL from=6,100,0 size=10x1x1 block=create:blaze_burner set=10
+[14:32:54] [Server thread/INFO]: [cfctest] SETUP name=v2_burner_clear2 file=v2_burner_clear2.nbt size=10x1x1 pattern=dirt attach=chest fuelSlot=64 replaceBE=true cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:32:54] [Server thread/INFO]: [cfctest] SETUP ok name=v2_burner_clear2 file=v2_burner_clear2.nbt size=10x1x1 pattern=dirt attach=chest@1,100,0 fuelSlot=64 replaceBE=true cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:32:54] [Server thread/INFO]: [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=10;minecraft:gunpowder=64 contents=[0:minecraft:dirt x10; 1:minecraft:gunpowder x64]
+[14:32:56] [Server thread/INFO]: [cfctest] GIVEFUEL pos=0,100,0 slot4=64 inv=[0:create:schematic x1; 4:minecraft:gunpowder x64]
+[14:32:56] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=22096 state=PAUSED status=ready placed=0 toPlace=10 fuel=400 crate=false printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=5,100,0 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1; 4:minecraft:gunpowder x64]
+[14:32:56] [Server thread/INFO]: [cfctest] BENCH armed label=v2_burner_clear2 cannon=0,100,0 gameTime=22101 maxTicks=200 pauseGrace=25 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:32:56] [Server thread/INFO]: [cfctest] BENCH armed label=v2_burner_clear2 cannon=0,100,0 gameTime=22101 maxTicks=200 pauseGrace=25 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:32:56] [Server thread/INFO]: [cfctest] BENCH v2_burner_clear2 startRequested armGameTime=22101 startGameTime=22103 blocksToPlace=10 blocksPlaced=0
+[14:32:59] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_burner_clear2 outcome=stopped cannon=0,100,0 armGameTime=22101 startGameTime=22103 endGameTime=22148 elapsedTicks=46 progressTicks=5 stoppedElapsed=6 wallMillis=2299 expectedBlocks=10 startPlaced=0 peakPlaced=10 placedDelta=10 blocksPerTick=2.000 blocksPerGameSecond=40.00 blocksPerRealSecond=4.35 rows=46 endState=STOPPED endStatus=finished fuel=390 crate=false missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x64]
+[14:32:59] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=22152 state=STOPPED status=finished placed=0 toPlace=0 fuel=390 crate=false printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x64]
+[14:32:59] [Server thread/INFO]: [cfctest] DUMPCHEST pos=1,100,0 contents=[1:minecraft:gunpowder x64]
+[14:32:59] [Server thread/INFO]: [cfctest] DUMPINV pos=0,100,0 contents=[1:create:empty_schematic x1; 4:minecraft:gunpowder x64]
+[14:33:00] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=create:blaze_burner count=0 total=10
+[14:33:00] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=10 total=10
+[14:33:01] [RCON Client /127.0.0.1 #7/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:33:08] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:33:08] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:33:09] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:33:09] [Server thread/INFO]: [cfctest] FILL from=6,100,0 size=10x1x1 block=minecraft:stone set=10
+[14:33:09] [Server thread/INFO]: [cfctest] SETUP name=v2_ids_unknown file=v2_ids_unknown.nbt size=10x1x1 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:33:09] [Server thread/INFO]: [cfctest] SETUP ok name=v2_ids_unknown file=v2_ids_unknown.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:33:10] [Server thread/INFO]: [cfctest] BENCH armed label=v2_ids_unknown cannon=0,100,0 gameTime=22364 maxTicks=100 pauseGrace=25 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:33:10] [Server thread/INFO]: [cfctest] BENCH armed label=v2_ids_unknown cannon=0,100,0 gameTime=22364 maxTicks=100 pauseGrace=25 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:33:10] [Server thread/INFO]: [cfctest] BENCH v2_ids_unknown startRequested armGameTime=22364 startGameTime=22366 blocksToPlace=10 blocksPlaced=0
+[14:33:12] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_ids_unknown outcome=stopped cannon=0,100,0 armGameTime=22364 startGameTime=22366 endGameTime=22411 elapsedTicks=46 progressTicks=5 stoppedElapsed=6 wallMillis=2299 expectedBlocks=10 startPlaced=0 peakPlaced=10 placedDelta=10 blocksPerTick=2.000 blocksPerGameSecond=40.00 blocksPerRealSecond=4.35 rows=46 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:33:12] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:stone count=0 total=10
+[14:33:12] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=10 total=10
+[14:33:13] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:33:13] [Server thread/INFO]: [cfctest] FILL from=6,100,0 size=10x1x1 block=minecraft:stone set=10
+[14:33:13] [Server thread/INFO]: [cfctest] SETUP name=v2_ids_invalid_kept file=v2_ids_invalid_kept.nbt size=10x1x1 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:33:13] [Server thread/INFO]: [cfctest] SETUP ok name=v2_ids_invalid_kept file=v2_ids_invalid_kept.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:33:14] [Server thread/INFO]: [cfctest] BENCH armed label=v2_ids_invalid_kept cannon=0,100,0 gameTime=22445 maxTicks=100 pauseGrace=25 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:33:14] [Server thread/INFO]: [cfctest] BENCH armed label=v2_ids_invalid_kept cannon=0,100,0 gameTime=22445 maxTicks=100 pauseGrace=25 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:33:14] [Server thread/INFO]: [cfctest] BENCH v2_ids_invalid_kept startRequested armGameTime=22445 startGameTime=22447 blocksToPlace=10 blocksPlaced=0
+[14:33:16] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_ids_invalid_kept outcome=stopped cannon=0,100,0 armGameTime=22445 startGameTime=22447 endGameTime=22492 elapsedTicks=46 progressTicks=5 stoppedElapsed=6 wallMillis=2292 expectedBlocks=10 startPlaced=0 peakPlaced=10 placedDelta=10 blocksPerTick=2.000 blocksPerGameSecond=40.00 blocksPerRealSecond=4.36 rows=46 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:33:16] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:stone count=0 total=10
+[14:33:16] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=10 total=10
+[14:33:17] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:33:17] [Server thread/INFO]: [cfctest] SETUP name=v2_ids_bad_speed file=v2_ids_bad_speed.nbt size=10x1x1 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:33:17] [Server thread/INFO]: [cfctest] SETUP ok name=v2_ids_bad_speed file=v2_ids_bad_speed.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:33:18] [Server thread/INFO]: [cfctest] BENCH armed label=v2_ids_bad_speed cannon=0,100,0 gameTime=22527 maxTicks=100 pauseGrace=25 settleTicks=30 maxArmTicks=200 state=STOPPED
+[14:33:18] [Server thread/INFO]: [cfctest] BENCH armed label=v2_ids_bad_speed cannon=0,100,0 gameTime=22527 maxTicks=100 pauseGrace=25 settleTicks=30 maxArmTicks=200 state=STOPPED
+[14:33:18] [Server thread/INFO]: [cfctest] BENCH v2_ids_bad_speed startRequested armGameTime=22527 startGameTime=22530 blocksToPlace=10 blocksPlaced=0
+[14:33:20] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_ids_bad_speed outcome=stopped cannon=0,100,0 armGameTime=22527 startGameTime=22530 endGameTime=22565 elapsedTicks=36 progressTicks=5 stoppedElapsed=6 wallMillis=1798 expectedBlocks=10 startPlaced=0 peakPlaced=10 placedDelta=10 blocksPerTick=2.000 blocksPerGameSecond=40.00 blocksPerRealSecond=5.56 rows=36 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=1 flyingDetail=[15,100,0:0/15] inv=[1:create:empty_schematic x1]
+[14:33:20] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=9 total=10
+[14:33:21] [RCON Client /127.0.0.1 #8/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:33:31] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:33:31] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=10 total=10
+[14:33:31] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=22795 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:33:31] [RCON Client /127.0.0.1 #9/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:33:41] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:33:41] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:33:41] [Server thread/INFO]: [cfctest] SETUP name=speed_big file=speed_big.nbt size=12x10x5 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,10,5]
+[14:33:41] [Server thread/INFO]: [cfctest] SETUP ok name=speed_big file=speed_big.nbt size=12x10x5 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,10,5]
+[14:33:41] [Server thread/INFO]: [cfctest] BENCH armed label=fast_window cannon=0,100,0 gameTime=23002 maxTicks=210 pauseGrace=60 settleTicks=0 maxArmTicks=200 state=PAUSED
+[14:33:41] [Server thread/INFO]: [cfctest] BENCH armed label=fast_window cannon=0,100,0 gameTime=23002 maxTicks=210 pauseGrace=60 settleTicks=0 maxArmTicks=200 state=PAUSED
+[14:33:42] [Server thread/INFO]: [cfctest] BENCH fast_window startRequested armGameTime=23002 startGameTime=23004 blocksToPlace=600 blocksPlaced=0
+[14:33:52] [Server thread/INFO]: [cfctest] BENCH DONE label=fast_window outcome=window cannon=0,100,0 armGameTime=23002 startGameTime=23004 endGameTime=23213 elapsedTicks=210 progressTicks=210 stoppedElapsed=-1 wallMillis=10500 expectedBlocks=600 startPlaced=0 peakPlaced=382 placedDelta=382 blocksPerTick=1.819 blocksPerGameSecond=36.38 blocksPerRealSecond=36.38 rows=210 endState=RUNNING endStatus=placing fuel=0 crate=true missingItem=none anchor=6,100,0 currentTarget=15,106,1 placed=382 toPlace=600 flying=1 flyingDetail=[15,106,1:8/16] inv=[0:create:schematic x1]
+[14:33:52] [Server thread/INFO]: [cfctest] SETSTATE pos=0,100,0 state=PAUSED
+[14:33:53] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=23239 state=PAUSED status=placing placed=390 toPlace=600 fuel=0 crate=true printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=11,106,2 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:33:54] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=12x10x5 block=minecraft:dirt count=390 total=600
+[14:33:54] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:33:54] [Server thread/INFO]: [cfctest] SETUP name=speed_big_base file=speed_big_base.nbt size=12x10x5 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,10,5]
+[14:33:54] [Server thread/INFO]: [cfctest] SETUP ok name=speed_big_base file=speed_big_base.nbt size=12x10x5 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,10,5]
+[14:33:55] [Server thread/INFO]: [cfctest] BENCH armed label=base_window cannon=0,100,0 gameTime=23264 maxTicks=210 pauseGrace=60 settleTicks=0 maxArmTicks=200 state=PAUSED
+[14:33:55] [Server thread/INFO]: [cfctest] BENCH armed label=base_window cannon=0,100,0 gameTime=23264 maxTicks=210 pauseGrace=60 settleTicks=0 maxArmTicks=200 state=PAUSED
+[14:33:55] [Server thread/INFO]: [cfctest] BENCH base_window startRequested armGameTime=23264 startGameTime=23266 blocksToPlace=600 blocksPlaced=0
+[14:34:05] [Server thread/INFO]: [cfctest] BENCH DONE label=base_window outcome=window cannon=0,100,0 armGameTime=23264 startGameTime=23266 endGameTime=23475 elapsedTicks=210 progressTicks=210 stoppedElapsed=-1 wallMillis=10499 expectedBlocks=600 startPlaced=0 peakPlaced=20 placedDelta=20 blocksPerTick=0.095 blocksPerGameSecond=1.90 blocksPerRealSecond=1.90 rows=210 endState=RUNNING endStatus=placing fuel=0 crate=true missingItem=none anchor=6,100,0 currentTarget=13,100,1 placed=20 toPlace=600 flying=2 flyingDetail=[12,100,1:2/13; 13,100,1:14/14] inv=[0:create:schematic x1]
+[14:34:05] [Server thread/INFO]: [cfctest] SETSTATE pos=0,100,0 state=PAUSED
+[14:34:06] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=23496 state=PAUSED status=placing placed=20 toPlace=600 fuel=0 crate=true printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=13,100,1 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:34:06] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=12x10x5 block=minecraft:dirt count=20 total=600
+[14:34:07] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:34:07] [Server thread/INFO]: [cfctest] SETUP name=base_full file=base_full.nbt size=10x2x1 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,2,1]
+[14:34:07] [Server thread/INFO]: [cfctest] SETUP ok name=base_full file=base_full.nbt size=10x2x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,2,1]
+[14:34:07] [Server thread/INFO]: [cfctest] BENCH armed label=base_full cannon=0,100,0 gameTime=23516 maxTicks=400 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:34:07] [Server thread/INFO]: [cfctest] BENCH armed label=base_full cannon=0,100,0 gameTime=23516 maxTicks=400 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:34:07] [Server thread/INFO]: [cfctest] BENCH base_full startRequested armGameTime=23516 startGameTime=23518 blocksToPlace=20 blocksPlaced=0
+[14:34:20] [Server thread/INFO]: [cfctest] BENCH DONE label=base_full outcome=stopped cannon=0,100,0 armGameTime=23516 startGameTime=23518 endGameTime=23778 elapsedTicks=261 progressTicks=220 stoppedElapsed=221 wallMillis=13049 expectedBlocks=20 startPlaced=0 peakPlaced=20 placedDelta=20 blocksPerTick=0.091 blocksPerGameSecond=1.82 blocksPerRealSecond=1.53 rows=261 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:34:20] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=23782 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:34:21] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x2x1 block=minecraft:dirt count=20 total=20
+[14:34:21] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:34:22] [Server thread/INFO]: [cfctest] SETUP name=fast_full file=fast_full.nbt size=12x5x5 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,5,5]
+[14:34:22] [Server thread/INFO]: [cfctest] SETUP ok name=fast_full file=fast_full.nbt size=12x5x5 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,5,5]
+[14:34:22] [Server thread/INFO]: [cfctest] BENCH armed label=fast_full cannon=0,100,0 gameTime=23808 maxTicks=300 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:34:22] [Server thread/INFO]: [cfctest] BENCH armed label=fast_full cannon=0,100,0 gameTime=23808 maxTicks=300 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:34:22] [Server thread/INFO]: [cfctest] BENCH fast_full startRequested armGameTime=23808 startGameTime=23810 blocksToPlace=300 blocksPlaced=0
+[14:34:32] [Server thread/INFO]: [cfctest] BENCH DONE label=fast_full outcome=stopped cannon=0,100,0 armGameTime=23808 startGameTime=23810 endGameTime=24015 elapsedTicks=206 progressTicks=165 stoppedElapsed=166 wallMillis=10300 expectedBlocks=300 startPlaced=0 peakPlaced=300 placedDelta=300 blocksPerTick=1.818 blocksPerGameSecond=36.36 blocksPerRealSecond=29.13 rows=206 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=1 flyingDetail=[17,104,4:0/16] inv=[1:create:empty_schematic x1]
+[14:34:32] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=24019 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:34:33] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=12x5x5 block=minecraft:dirt count=300 total=300
+[14:34:33] [RCON Client /127.0.0.1 #10/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:34:36] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:34:36] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:34:37] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:34:37] [Server thread/INFO]: [cfctest] SETUP name=mat5 file=mat5.nbt size=10x1x1 pattern=dirt attach=chest fuelSlot=64 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:34:37] [Server thread/INFO]: [cfctest] SETUP ok name=mat5 file=mat5.nbt size=10x1x1 pattern=dirt attach=chest@1,100,0 fuelSlot=64 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:34:37] [Server thread/INFO]: [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=5 contents=[0:minecraft:dirt x5]
+[14:34:38] [Server thread/INFO]: [cfctest] BENCH armed label=materials5 cannon=0,100,0 gameTime=24123 maxTicks=220 pauseGrace=60 settleTicks=20 maxArmTicks=200 state=PAUSED
+[14:34:38] [Server thread/INFO]: [cfctest] BENCH armed label=materials5 cannon=0,100,0 gameTime=24123 maxTicks=220 pauseGrace=60 settleTicks=20 maxArmTicks=200 state=PAUSED
+[14:34:38] [Server thread/INFO]: [cfctest] BENCH materials5 startRequested armGameTime=24123 startGameTime=24125 blocksToPlace=10 blocksPlaced=0
+[14:34:41] [Server thread/INFO]: [cfctest] BENCH DONE label=materials5 outcome=paused:missingBlock cannon=0,100,0 armGameTime=24123 startGameTime=24125 endGameTime=24186 elapsedTicks=62 progressTicks=62 stoppedElapsed=-1 wallMillis=3098 expectedBlocks=10 startPlaced=0 peakPlaced=5 placedDelta=5 blocksPerTick=0.081 blocksPerGameSecond=1.61 blocksPerRealSecond=1.61 rows=62 endState=PAUSED endStatus=missingBlock fuel=395 crate=false missingItem=minecraft:dirt x1 anchor=6,100,0 currentTarget=11,100,0 placed=5 toPlace=10 flying=0 flyingDetail=[] inv=[0:create:schematic x1; 4:minecraft:gunpowder x63]
+[14:34:41] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=24189 state=PAUSED status=missingBlock placed=5 toPlace=10 fuel=395 crate=false printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=11,100,0 missingItem=minecraft:dirt x1 flying=0 flyingDetail=[] inv=[0:create:schematic x1; 4:minecraft:gunpowder x63]
+[14:34:41] [Server thread/INFO]: [cfctest] DUMPCHEST pos=1,100,0 contents=[empty]
+[14:34:41] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=5 total=10
+[14:34:42] [Server thread/INFO]: [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=5 contents=[0:minecraft:dirt x5]
+[14:34:42] [Server thread/INFO]: [cfctest] BENCH armed label=materials5_resume cannon=0,100,0 gameTime=24210 maxTicks=100 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:34:42] [Server thread/INFO]: [cfctest] BENCH armed label=materials5_resume cannon=0,100,0 gameTime=24210 maxTicks=100 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:34:52] [Server thread/INFO]: [cfctest] BENCH DONE label=materials5_resume outcome=not-ready cannon=0,100,0 armGameTime=24210 startGameTime=0 endGameTime=0 elapsedTicks=0 progressTicks=0 stoppedElapsed=-1 wallMillis=0 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=0 endState=STOPPED endStatus=finished fuel=390 crate=false missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+[14:34:52] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=24410 state=STOPPED status=finished placed=0 toPlace=0 fuel=390 crate=false printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+[14:34:52] [Server thread/INFO]: [cfctest] DUMPCHEST pos=1,100,0 contents=[empty]
+[14:34:52] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=10 total=10
+[14:34:53] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:34:53] [Server thread/INFO]: [cfctest] SETUP name=mat0 file=mat0.nbt size=10x1x1 pattern=dirt attach=chest fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:34:53] [Server thread/INFO]: [cfctest] SETUP ok name=mat0 file=mat0.nbt size=10x1x1 pattern=dirt attach=chest@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:34:53] [Server thread/INFO]: [cfctest] FILLCHEST pos=1,100,0 spec=none contents=[empty]
+[14:34:53] [Server thread/INFO]: [cfctest] BENCH armed label=materials0 cannon=0,100,0 gameTime=24441 maxTicks=150 pauseGrace=50 settleTicks=0 maxArmTicks=200 state=PAUSED
+[14:34:53] [Server thread/INFO]: [cfctest] BENCH armed label=materials0 cannon=0,100,0 gameTime=24441 maxTicks=150 pauseGrace=50 settleTicks=0 maxArmTicks=200 state=PAUSED
+[14:35:03] [Server thread/INFO]: [cfctest] BENCH DONE label=materials0 outcome=not-ready cannon=0,100,0 armGameTime=24441 startGameTime=0 endGameTime=0 elapsedTicks=0 progressTicks=0 stoppedElapsed=-1 wallMillis=0 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=0 endState=PAUSED endStatus=noGunpowder fuel=0 crate=false missingItem=none anchor=6,100,0 currentTarget=5,100,0 placed=0 toPlace=10 flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:35:03] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=24642 state=PAUSED status=noGunpowder placed=0 toPlace=10 fuel=0 crate=false printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=5,100,0 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:35:04] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=0 total=10
+[14:35:04] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:35:04] [Server thread/INFO]: [cfctest] SETUP name=mat5_nofuel file=mat5_nofuel.nbt size=10x1x1 pattern=dirt attach=chest fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:35:04] [Server thread/INFO]: [cfctest] SETUP ok name=mat5_nofuel file=mat5_nofuel.nbt size=10x1x1 pattern=dirt attach=chest@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:35:05] [Server thread/INFO]: [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=5;minecraft:gunpowder=64 contents=[0:minecraft:dirt x5; 1:minecraft:gunpowder x64]
+[14:35:05] [Server thread/INFO]: [cfctest] BENCH armed label=materials_nofuel cannon=0,100,0 gameTime=24668 maxTicks=150 pauseGrace=50 settleTicks=0 maxArmTicks=200 state=PAUSED
+[14:35:05] [Server thread/INFO]: [cfctest] BENCH armed label=materials_nofuel cannon=0,100,0 gameTime=24668 maxTicks=150 pauseGrace=50 settleTicks=0 maxArmTicks=200 state=PAUSED
+[14:35:15] [Server thread/INFO]: [cfctest] BENCH DONE label=materials_nofuel outcome=not-ready cannon=0,100,0 armGameTime=24668 startGameTime=0 endGameTime=0 elapsedTicks=0 progressTicks=0 stoppedElapsed=-1 wallMillis=0 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=0 endState=PAUSED endStatus=noGunpowder fuel=0 crate=false missingItem=none anchor=6,100,0 currentTarget=5,100,0 placed=0 toPlace=10 flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:35:15] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=24868 state=PAUSED status=noGunpowder placed=0 toPlace=10 fuel=0 crate=false printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=5,100,0 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:35:15] [Server thread/INFO]: [cfctest] DUMPCHEST pos=1,100,0 contents=[0:minecraft:dirt x5; 1:minecraft:gunpowder x64]
+[14:35:15] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=0 total=10
+[14:35:16] [RCON Client /127.0.0.1 #11/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:35:24] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:35:24] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:35:25] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:35:25] [Server thread/INFO]: [cfctest] SETUP name=notickprotect file=notickprotect.nbt size=12x5x5 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,5,5]
+[14:35:25] [Server thread/INFO]: [cfctest] SETUP ok name=notickprotect file=notickprotect.nbt size=12x5x5 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,5,5]
+[14:35:26] [Server thread/INFO]: [cfctest] BENCH armed label=notickprotect cannon=0,100,0 gameTime=25084 maxTicks=300 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:35:26] [Server thread/INFO]: [cfctest] BENCH armed label=notickprotect cannon=0,100,0 gameTime=25084 maxTicks=300 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:35:26] [Server thread/INFO]: [cfctest] BENCH notickprotect startRequested armGameTime=25084 startGameTime=25086 blocksToPlace=300 blocksPlaced=0
+[14:35:36] [Server thread/INFO]: [cfctest] BENCH DONE label=notickprotect outcome=stopped cannon=0,100,0 armGameTime=25084 startGameTime=25086 endGameTime=25291 elapsedTicks=206 progressTicks=165 stoppedElapsed=166 wallMillis=10299 expectedBlocks=300 startPlaced=0 peakPlaced=300 placedDelta=300 blocksPerTick=1.818 blocksPerGameSecond=36.36 blocksPerRealSecond=29.13 rows=206 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=1 flyingDetail=[17,104,4:0/16] inv=[1:create:empty_schematic x1]
+[14:35:36] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=25295 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:35:36] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=12x5x5 block=minecraft:dirt count=300 total=300
+[14:35:37] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:35:37] [Server thread/INFO]: [cfctest] SETUP name=budget1 file=budget1.nbt size=12x2x1 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,2,1]
+[14:35:37] [Server thread/INFO]: [cfctest] SETUP ok name=budget1 file=budget1.nbt size=12x2x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,2,1]
+[14:35:37] [Server thread/INFO]: [cfctest] BENCH armed label=budget1 cannon=0,100,0 gameTime=25321 maxTicks=600 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:35:37] [Server thread/INFO]: [cfctest] BENCH armed label=budget1 cannon=0,100,0 gameTime=25321 maxTicks=600 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:35:37] [Server thread/INFO]: [cfctest] BENCH budget1 startRequested armGameTime=25321 startGameTime=25323 blocksToPlace=24 blocksPlaced=0
+[14:35:40] [Server thread/INFO]: [cfctest] BENCH DONE label=budget1 outcome=stopped cannon=0,100,0 armGameTime=25321 startGameTime=25323 endGameTime=25376 elapsedTicks=54 progressTicks=13 stoppedElapsed=14 wallMillis=2699 expectedBlocks=24 startPlaced=0 peakPlaced=24 placedDelta=24 blocksPerTick=1.846 blocksPerGameSecond=36.92 blocksPerRealSecond=8.89 rows=54 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=1 flyingDetail=[17,101,0:0/16] inv=[1:create:empty_schematic x1]
+[14:35:40] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=25376 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=1 flyingDetail=[17,101,0:0/16] inv=[1:create:empty_schematic x1]
+[14:35:40] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=12x2x1 block=minecraft:dirt count=24 total=24
+[14:35:41] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:35:41] [Server thread/INFO]: [cfctest] SETUP name=speed400 file=speed400.nbt size=12x8x5 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,8,5]
+[14:35:41] [Server thread/INFO]: [cfctest] SETUP ok name=speed400 file=speed400.nbt size=12x8x5 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,8,5]
+[14:35:41] [Server thread/INFO]: [cfctest] BENCH armed label=speed400 cannon=0,100,0 gameTime=25402 maxTicks=120 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:35:42] [Server thread/INFO]: [cfctest] BENCH armed label=speed400 cannon=0,100,0 gameTime=25402 maxTicks=120 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:35:42] [Server thread/INFO]: [cfctest] BENCH speed400 startRequested armGameTime=25402 startGameTime=25404 blocksToPlace=480 blocksPlaced=0
+[14:35:44] [Server thread/INFO]: [cfctest] BENCH DONE label=speed400 outcome=stopped cannon=0,100,0 armGameTime=25402 startGameTime=25404 endGameTime=25457 elapsedTicks=54 progressTicks=13 stoppedElapsed=14 wallMillis=2692 expectedBlocks=480 startPlaced=0 peakPlaced=473 placedDelta=473 blocksPerTick=36.385 blocksPerGameSecond=727.69 blocksPerRealSecond=175.71 rows=54 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=1 flyingDetail=[17,107,4:1/17] inv=[1:create:empty_schematic x1]
+[14:35:44] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=25458 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=1 flyingDetail=[17,107,4:1/17] inv=[1:create:empty_schematic x1]
+[14:35:45] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=12x8x5 block=minecraft:dirt count=479 total=480
+[14:35:45] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:35:45] [Server thread/INFO]: [cfctest] SETUP name=speed400prot file=speed400prot.nbt size=12x8x5 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,8,5]
+[14:35:45] [Server thread/INFO]: [cfctest] SETUP ok name=speed400prot file=speed400prot.nbt size=12x8x5 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,8,5]
+[14:35:46] [Server thread/INFO]: [cfctest] BENCH armed label=speed400protected cannon=0,100,0 gameTime=25484 maxTicks=200 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:35:46] [Server thread/INFO]: [cfctest] BENCH armed label=speed400protected cannon=0,100,0 gameTime=25484 maxTicks=200 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+[14:35:46] [Server thread/INFO]: [cfctest] BENCH speed400protected startRequested armGameTime=25484 startGameTime=25486 blocksToPlace=480 blocksPlaced=0
+[14:35:48] [Server thread/INFO]: [cfctest] BENCH DONE label=speed400protected outcome=stopped cannon=0,100,0 armGameTime=25484 startGameTime=25486 endGameTime=25539 elapsedTicks=54 progressTicks=13 stoppedElapsed=14 wallMillis=2701 expectedBlocks=480 startPlaced=0 peakPlaced=473 placedDelta=473 blocksPerTick=36.385 blocksPerGameSecond=727.69 blocksPerRealSecond=175.12 rows=54 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=1 flyingDetail=[17,107,4:1/17] inv=[1:create:empty_schematic x1]
+[14:35:48] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=25539 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=1 flyingDetail=[17,107,4:1/17] inv=[1:create:empty_schematic x1]
+[14:35:49] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=12x8x5 block=minecraft:dirt count=479 total=480
+[14:35:49] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:35:49] [Server thread/INFO]: [cfctest] SETUP name=lazy1 file=lazy1.nbt size=10x1x1 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:35:49] [Server thread/INFO]: [cfctest] SETUP ok name=lazy1 file=lazy1.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:35:50] [Server thread/INFO]: [cfctest] BENCH armed label=lazy1 cannon=0,100,0 gameTime=25565 maxTicks=100 pauseGrace=30 settleTicks=30 maxArmTicks=200 state=PAUSED
+[14:35:50] [Server thread/INFO]: [cfctest] BENCH armed label=lazy1 cannon=0,100,0 gameTime=25565 maxTicks=100 pauseGrace=30 settleTicks=30 maxArmTicks=200 state=PAUSED
+[14:35:50] [Server thread/INFO]: [cfctest] BENCH lazy1 startRequested armGameTime=25565 startGameTime=25567 blocksToPlace=10 blocksPlaced=0
+[14:35:51] [Server thread/INFO]: [cfctest] BENCH DONE label=lazy1 outcome=stopped cannon=0,100,0 armGameTime=25565 startGameTime=25567 endGameTime=25602 elapsedTicks=36 progressTicks=5 stoppedElapsed=6 wallMillis=1800 expectedBlocks=10 startPlaced=0 peakPlaced=10 placedDelta=10 blocksPerTick=2.000 blocksPerGameSecond=40.00 blocksPerRealSecond=5.56 rows=36 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:35:52] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=25606 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:35:52] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=10 total=10
+[14:35:52] [RCON Client /127.0.0.1 #12/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:36:04] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:36:04] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=12x8x5 block=minecraft:dirt count=10 total=480
+[14:36:05] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=25867 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:36:05] [RCON Client /127.0.0.1 #13/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:36:28] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:36:28] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:36:29] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:36:29] [Server thread/INFO]: [cfctest] SETUP name=gp_compat file=gp_compat.nbt size=10x1x1 pattern=dirt attach=chest fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:36:29] [Server thread/INFO]: [cfctest] SETUP ok name=gp_compat file=gp_compat.nbt size=10x1x1 pattern=dirt attach=chest@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:36:29] [Server thread/INFO]: [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=5;minecraft:gunpowder=64 contents=[0:minecraft:dirt x5; 1:minecraft:gunpowder x64]
+[14:36:29] [Server thread/INFO]: [cfctest] BENCH armed label=gp_compat cannon=0,100,0 gameTime=26361 maxTicks=220 pauseGrace=60 settleTicks=20 maxArmTicks=200 state=PAUSED
+[14:36:29] [Server thread/INFO]: [cfctest] BENCH armed label=gp_compat cannon=0,100,0 gameTime=26361 maxTicks=220 pauseGrace=60 settleTicks=20 maxArmTicks=200 state=PAUSED
+[14:36:30] [Server thread/INFO]: [cfctest] BENCH gp_compat startRequested armGameTime=26361 startGameTime=26364 blocksToPlace=10 blocksPlaced=0
+[14:36:33] [Server thread/INFO]: [cfctest] BENCH DONE label=gp_compat outcome=paused:missingBlock cannon=0,100,0 armGameTime=26361 startGameTime=26364 endGameTime=26425 elapsedTicks=62 progressTicks=62 stoppedElapsed=-1 wallMillis=3100 expectedBlocks=10 startPlaced=0 peakPlaced=5 placedDelta=5 blocksPerTick=0.081 blocksPerGameSecond=1.61 blocksPerRealSecond=1.61 rows=62 endState=PAUSED endStatus=missingBlock fuel=395 crate=false missingItem=minecraft:dirt x1 anchor=6,100,0 currentTarget=11,100,0 placed=5 toPlace=10 flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:36:33] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=26427 state=PAUSED status=missingBlock placed=5 toPlace=10 fuel=395 crate=false printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=11,100,0 missingItem=minecraft:dirt x1 flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:36:33] [Server thread/INFO]: [cfctest] DUMPCHEST pos=1,100,0 contents=[1:minecraft:gunpowder x63]
+[14:36:33] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=5 total=10
+[14:36:34] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:36:34] [Server thread/INFO]: [cfctest] SETUP name=gp_nocompat file=gp_nocompat.nbt size=10x1x1 pattern=dirt attach=chest fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:36:34] [Server thread/INFO]: [cfctest] SETUP ok name=gp_nocompat file=gp_nocompat.nbt size=10x1x1 pattern=dirt attach=chest@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:36:34] [Server thread/INFO]: [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=5;minecraft:gunpowder=64 contents=[0:minecraft:dirt x5; 1:minecraft:gunpowder x64]
+[14:36:35] [Server thread/INFO]: [cfctest] BENCH armed label=gp_nocompat cannon=0,100,0 gameTime=26463 maxTicks=150 pauseGrace=50 settleTicks=0 maxArmTicks=200 state=PAUSED
+[14:36:35] [Server thread/INFO]: [cfctest] BENCH armed label=gp_nocompat cannon=0,100,0 gameTime=26463 maxTicks=150 pauseGrace=50 settleTicks=0 maxArmTicks=200 state=PAUSED
+[14:36:45] [Server thread/INFO]: [cfctest] BENCH DONE label=gp_nocompat outcome=not-ready cannon=0,100,0 armGameTime=26463 startGameTime=0 endGameTime=0 elapsedTicks=0 progressTicks=0 stoppedElapsed=-1 wallMillis=0 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=0 endState=PAUSED endStatus=noGunpowder fuel=0 crate=false missingItem=none anchor=6,100,0 currentTarget=5,100,0 placed=0 toPlace=10 flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:36:45] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=26664 state=PAUSED status=noGunpowder placed=0 toPlace=10 fuel=0 crate=false printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=5,100,0 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:36:45] [Server thread/INFO]: [cfctest] DUMPCHEST pos=1,100,0 contents=[0:minecraft:dirt x5; 1:minecraft:gunpowder x64]
+[14:36:45] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=0 total=10
+[14:36:46] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:36:46] [Server thread/INFO]: [cfctest] SETUP name=gp_none file=gp_none.nbt size=10x1x1 pattern=dirt attach=chest fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:36:46] [Server thread/INFO]: [cfctest] SETUP ok name=gp_none file=gp_none.nbt size=10x1x1 pattern=dirt attach=chest@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+[14:36:46] [Server thread/INFO]: [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=5 contents=[0:minecraft:dirt x5]
+[14:36:46] [Server thread/INFO]: [cfctest] BENCH armed label=gp_none cannon=0,100,0 gameTime=26700 maxTicks=150 pauseGrace=50 settleTicks=0 maxArmTicks=200 state=PAUSED
+[14:36:46] [Server thread/INFO]: [cfctest] BENCH armed label=gp_none cannon=0,100,0 gameTime=26700 maxTicks=150 pauseGrace=50 settleTicks=0 maxArmTicks=200 state=PAUSED
+[14:36:56] [Server thread/INFO]: [cfctest] BENCH DONE label=gp_none outcome=not-ready cannon=0,100,0 armGameTime=26700 startGameTime=0 endGameTime=0 elapsedTicks=0 progressTicks=0 stoppedElapsed=-1 wallMillis=0 expectedBlocks=0 startPlaced=0 peakPlaced=0 placedDelta=0 blocksPerTick=0.000 blocksPerGameSecond=0.00 blocksPerRealSecond=0.00 rows=0 endState=PAUSED endStatus=noGunpowder fuel=0 crate=false missingItem=none anchor=6,100,0 currentTarget=5,100,0 placed=0 toPlace=10 flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:36:56] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=26901 state=PAUSED status=noGunpowder placed=0 toPlace=10 fuel=0 crate=false printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=5,100,0 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+[14:36:57] [Server thread/INFO]: [cfctest] DUMPCHEST pos=1,100,0 contents=[0:minecraft:dirt x5]
+[14:36:57] [RCON Client /127.0.0.1 #14/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:37:06] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:37:06] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:37:07] [Server thread/INFO]: [cfctest] SETUP name=v2_speed400_settle file=v2_speed400_settle.nbt size=12x8x5 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,8,5]
+[14:37:07] [Server thread/INFO]: [cfctest] SETUP ok name=v2_speed400_settle file=v2_speed400_settle.nbt size=12x8x5 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,8,5]
+[14:37:07] [Server thread/INFO]: [cfctest] BENCH armed label=v2_speed400_settle cannon=0,100,0 gameTime=27108 maxTicks=200 pauseGrace=60 settleTicks=140 maxArmTicks=200 state=STOPPED
+[14:37:07] [Server thread/INFO]: [cfctest] BENCH armed label=v2_speed400_settle cannon=0,100,0 gameTime=27108 maxTicks=200 pauseGrace=60 settleTicks=140 maxArmTicks=200 state=STOPPED
+[14:37:07] [Server thread/INFO]: [cfctest] BENCH v2_speed400_settle startRequested armGameTime=27108 startGameTime=27111 blocksToPlace=480 blocksPlaced=0
+[14:37:15] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_speed400_settle outcome=stopped cannon=0,100,0 armGameTime=27108 startGameTime=27111 endGameTime=27264 elapsedTicks=154 progressTicks=13 stoppedElapsed=14 wallMillis=7698 expectedBlocks=480 startPlaced=0 peakPlaced=473 placedDelta=473 blocksPerTick=36.385 blocksPerGameSecond=727.69 blocksPerRealSecond=61.44 rows=154 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:37:15] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=27268 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:37:15] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=12x8x5 block=minecraft:dirt count=480 total=480
+[14:37:16] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:37:16] [Server thread/INFO]: [cfctest] SETUP name=v2_speed400_budget1 file=v2_speed400_budget1.nbt size=12x8x5 pattern=dirt attach=creative fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,8,5]
+[14:37:16] [Server thread/INFO]: [cfctest] SETUP ok name=v2_speed400_budget1 file=v2_speed400_budget1.nbt size=12x8x5 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,8,5]
+[14:37:16] [Server thread/INFO]: [cfctest] BENCH armed label=v2_speed400_budget1 cannon=0,100,0 gameTime=27294 maxTicks=300 pauseGrace=60 settleTicks=140 maxArmTicks=200 state=PAUSED
+[14:37:16] [Server thread/INFO]: [cfctest] BENCH armed label=v2_speed400_budget1 cannon=0,100,0 gameTime=27294 maxTicks=300 pauseGrace=60 settleTicks=140 maxArmTicks=200 state=PAUSED
+[14:37:16] [Server thread/INFO]: [cfctest] BENCH v2_speed400_budget1 startRequested armGameTime=27294 startGameTime=27296 blocksToPlace=480 blocksPlaced=0
+[14:37:24] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_speed400_budget1 outcome=stopped cannon=0,100,0 armGameTime=27294 startGameTime=27296 endGameTime=27449 elapsedTicks=154 progressTicks=13 stoppedElapsed=14 wallMillis=7692 expectedBlocks=480 startPlaced=0 peakPlaced=473 placedDelta=473 blocksPerTick=36.385 blocksPerGameSecond=727.69 blocksPerRealSecond=61.49 rows=154 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:37:24] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=27450 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+[14:37:24] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=12x8x5 block=minecraft:dirt count=480 total=480
+[14:37:25] [RCON Client /127.0.0.1 #15/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:37:45] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:37:46] [Server thread/INFO]: [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+[14:37:46] [Server thread/INFO]: [cfctest] SETUP name=v2_budget_chest file=v2_budget_chest.nbt size=12x8x5 pattern=dirt attach=chest fuelSlot=64 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[12,8,5]
+[14:37:46] [Server thread/INFO]: [cfctest] SETUP ok name=v2_budget_chest file=v2_budget_chest.nbt size=12x8x5 pattern=dirt attach=chest@1,100,0 fuelSlot=64 replaceBE=false cannon=0,100,0 target=6,100,0 crate=false anchorTag=[I;6,100,0] boundsTag=[12,8,5]
+[14:37:46] [Server thread/INFO]: [cfctest] FILLCHEST pos=1,100,0 spec=minecraft:dirt=480;minecraft:gunpowder=64 contents=[0:minecraft:dirt x64; 1:minecraft:dirt x64; 2:minecraft:dirt x64; 3:minecraft:dirt x64; 4:minecraft:dirt x64; 5:minecraft:dirt x64; 6:minecraft:dirt x64; 7:minecraft:dirt x32; 8:minecraft:gunpowder x64]
+[14:37:48] [Server thread/INFO]: [cfctest] GIVEFUEL pos=0,100,0 slot4=64 inv=[0:create:schematic x1; 4:minecraft:gunpowder x64]
+[14:37:48] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=27935 state=PAUSED status=ready placed=0 toPlace=480 fuel=400 crate=false printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=5,100,0 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1; 4:minecraft:gunpowder x64]
+[14:37:48] [Server thread/INFO]: [cfctest] BENCH armed label=v2_budget_chest cannon=0,100,0 gameTime=27940 maxTicks=600 pauseGrace=60 settleTicks=140 maxArmTicks=200 state=PAUSED
+[14:37:48] [Server thread/INFO]: [cfctest] BENCH armed label=v2_budget_chest cannon=0,100,0 gameTime=27940 maxTicks=600 pauseGrace=60 settleTicks=140 maxArmTicks=200 state=PAUSED
+[14:37:48] [Server thread/INFO]: [cfctest] BENCH v2_budget_chest startRequested armGameTime=27940 startGameTime=27942 blocksToPlace=480 blocksPlaced=0
+[14:37:56] [Server thread/INFO]: [cfctest] BENCH DONE label=v2_budget_chest outcome=stopped cannon=0,100,0 armGameTime=27940 startGameTime=27942 endGameTime=28095 elapsedTicks=154 progressTicks=13 stoppedElapsed=14 wallMillis=7699 expectedBlocks=480 startPlaced=0 peakPlaced=462 placedDelta=462 blocksPerTick=35.538 blocksPerGameSecond=710.77 blocksPerRealSecond=60.01 rows=154 endState=STOPPED endStatus=finished fuel=320 crate=false missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+[14:37:56] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=28096 state=STOPPED status=finished placed=0 toPlace=0 fuel=320 crate=false printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+[14:37:56] [Server thread/INFO]: [cfctest] DUMPCHEST pos=1,100,0 contents=[8:minecraft:gunpowder x64]
+[14:37:57] [Server thread/INFO]: [cfctest] COUNT from=6,100,0 size=12x8x5 block=minecraft:dirt count=480 total=480
+[14:37:57] [RCON Client /127.0.0.1 #16/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:38:38] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:38:38] [Server thread/INFO]: [cfctest] PONG harness=cfctest gameTime=28935
+[14:38:39] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=28945 state=STOPPED status=finished placed=0 toPlace=0 fuel=320 crate=false printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+[14:38:39] [RCON Client /127.0.0.1 #17/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:39:52] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:39:52] [Server thread/INFO]: [cfctest] PONG harness=cfctest gameTime=30416
+[14:39:53] [RCON Client /127.0.0.1 #18/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:40:56] [Server thread/INFO]: CfcClient[/127.0.0.1:52146] logged in with entity id 39 at (0.5, 72.0, 5.5)
+[14:40:56] [Server thread/INFO]: CfcClient joined the game
+[14:42:48] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:42:48] [Server thread/INFO]: [cfctest] REPORT cannon=0,100,0 gameTime=33928 state=STOPPED status=finished placed=0 toPlace=0 fuel=320 crate=false printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1; 4:minecraft:gunpowder x63]
+[14:42:48] [RCON Client /127.0.0.1 #19/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:42:50] [Server thread/INFO]: CfcClient fell from a high place
+[14:43:34] [RCON Listener #1/INFO]: Thread RCON Client /127.0.0.1 started
+[14:43:34] [Server thread/INFO]: CfcClient lost connection: CFC client smoke complete
+[14:43:34] [Server thread/INFO]: CfcClient left the game
+[14:43:34] [Server thread/INFO]: Stopping server
+[14:43:34] [Server thread/INFO]: Saving players
+[14:43:34] [Server thread/INFO]: Saving worlds
+[14:43:34] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world-cfc]'/minecraft:overworld
+[14:43:34] [RCON Client /127.0.0.1 #20/INFO]: Thread RCON Client /127.0.0.1 shutting down
+[14:43:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world-cfc]'/minecraft:the_nether
+[14:43:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world-cfc]'/minecraft:the_end
+[14:43:35] [Server thread/INFO]: ThreadedAnvilChunkStorage (world-cfc): All chunks are saved
+[14:43:35] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:43:35] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:43:35] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[14:43:35] [Server thread/INFO]: Thread RCON Listener stopped

@@ -1,0 +1,2 @@
+> cfc reload
+  CFC configuration reloaded.

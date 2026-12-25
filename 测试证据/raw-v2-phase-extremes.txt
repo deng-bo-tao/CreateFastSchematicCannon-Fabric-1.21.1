@@ -1,0 +1,30 @@
+> cfc reload   [config change restore defaults]
+  CFC configuration reloaded.
+> cfc reload   [config change speed=400, budget=20ms, protection on]
+  CFC configuration reloaded.
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest setup v2_speed400_settle cannon=(0,100,0) target=(6,100,0) size=12x8x5 pattern=dirt attach=creative fuel=0 replaceBE=0
+  [cfctest] SETUP ok name=v2_speed400_settle file=v2_speed400_settle.nbt size=12x8x5 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,8,5]
+> cfctest bench v2_speed400_settle 0 100 0 200 60 140 200
+  [cfctest] BENCH armed label=v2_speed400_settle cannon=0,100,0 gameTime=27108 maxTicks=200 pauseGrace=60 settleTicks=140 maxArmTicks=200 state=STOPPED
+BENCH v2_speed400_settle: label=v2_speed400_settle outcome=stopped cannon=0,100,0 armGameTime=27108 startGameTime=27111 endGameTime=27264 elapsedTicks=154 progressTicks=13 stoppedElapsed=14 wallMillis=7698 expectedBlocks=480 startPlaced=0 peakPlaced=473 placedDelta=473 blocksPerTick=36.385 blocksPerGameSecond=727.69 blocksPerRealSecond=61.44 rows=154 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0
+> cfctest report 0 100 0
+  [cfctest] REPORT cannon=0,100,0 gameTime=27268 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+> cfctest count 6 100 0 12 8 5 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=12x8x5 block=minecraft:dirt count=480 total=480
+> cfc reload   [config change speed=400, budget=1ms, protection on]
+  CFC configuration reloaded.
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest setup v2_speed400_budget1 cannon=(0,100,0) target=(6,100,0) size=12x8x5 pattern=dirt attach=creative fuel=0 replaceBE=0
+  [cfctest] SETUP ok name=v2_speed400_budget1 file=v2_speed400_budget1.nbt size=12x8x5 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,8,5]
+> cfctest bench v2_speed400_budget1 0 100 0 300 60 140 200
+  [cfctest] BENCH armed label=v2_speed400_budget1 cannon=0,100,0 gameTime=27294 maxTicks=300 pauseGrace=60 settleTicks=140 maxArmTicks=200 state=PAUSED
+BENCH v2_speed400_budget1: label=v2_speed400_budget1 outcome=stopped cannon=0,100,0 armGameTime=27294 startGameTime=27296 endGameTime=27449 elapsedTicks=154 progressTicks=13 stoppedElapsed=14 wallMillis=7692 expectedBlocks=480 startPlaced=0 peakPlaced=473 placedDelta=473 blocksPerTick=36.385 blocksPerGameSecond=727.69 blocksPerRealSecond=61.49 rows=154 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0
+> cfctest report 0 100 0
+  [cfctest] REPORT cannon=0,100,0 gameTime=27450 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+> cfctest count 6 100 0 12 8 5 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=12x8x5 block=minecraft:dirt count=480 total=480
+> cfc reload   [config change restore defaults]
+  CFC configuration reloaded.

@@ -1,0 +1,54 @@
+> cfc reload   [config change restore defaults]
+  CFC configuration reloaded.
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest setup speed_big cannon=(0,100,0) target=(6,100,0) size=12x10x5 pattern=dirt attach=creative fuel=0 replaceBE=0
+  [cfctest] SETUP ok name=speed_big file=speed_big.nbt size=12x10x5 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,10,5]
+> cfctest bench fast_window 0 100 0 210 60 0 200
+  [cfctest] BENCH armed label=fast_window cannon=0,100,0 gameTime=23002 maxTicks=210 pauseGrace=60 settleTicks=0 maxArmTicks=200 state=PAUSED
+BENCH fast_window: label=fast_window outcome=window cannon=0,100,0 armGameTime=23002 startGameTime=23004 endGameTime=23213 elapsedTicks=210 progressTicks=210 stoppedElapsed=-1 wallMillis=10500 expectedBlocks=600 startPlaced=0 peakPlaced=382 placedDelta=382 blocksPerTick=1.819 blocksPerGameSecond=36.38 blocksPerRealSecond=36.38 rows=210 endState=RUNNING endStatus=placing fuel=0 crate=true missingItem=none anchor=6,100,0 currentTarget=15,106,1 placed=382 toPlace=600 flying=1
+> cfctest setstate 0 100 0 PAUSED
+  [cfctest] SETSTATE pos=0,100,0 state=PAUSED
+> cfctest report 0 100 0
+  [cfctest] REPORT cannon=0,100,0 gameTime=23239 state=PAUSED status=placing placed=390 toPlace=600 fuel=0 crate=true printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=11,106,2 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+> cfctest count 6 100 0 12 10 5 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=12x10x5 block=minecraft:dirt count=390 total=600
+> cfc reload   [config change baseline]
+  CFC configuration reloaded.
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest setup speed_big_base cannon=(0,100,0) target=(6,100,0) size=12x10x5 pattern=dirt attach=creative fuel=0 replaceBE=0
+  [cfctest] SETUP ok name=speed_big_base file=speed_big_base.nbt size=12x10x5 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,10,5]
+> cfctest bench base_window 0 100 0 210 60 0 200
+  [cfctest] BENCH armed label=base_window cannon=0,100,0 gameTime=23264 maxTicks=210 pauseGrace=60 settleTicks=0 maxArmTicks=200 state=PAUSED
+BENCH base_window: label=base_window outcome=window cannon=0,100,0 armGameTime=23264 startGameTime=23266 endGameTime=23475 elapsedTicks=210 progressTicks=210 stoppedElapsed=-1 wallMillis=10499 expectedBlocks=600 startPlaced=0 peakPlaced=20 placedDelta=20 blocksPerTick=0.095 blocksPerGameSecond=1.90 blocksPerRealSecond=1.90 rows=210 endState=RUNNING endStatus=placing fuel=0 crate=true missingItem=none anchor=6,100,0 currentTarget=13,100,1 placed=20 toPlace=600 flying=2
+> cfctest setstate 0 100 0 PAUSED
+  [cfctest] SETSTATE pos=0,100,0 state=PAUSED
+> cfctest report 0 100 0
+  [cfctest] REPORT cannon=0,100,0 gameTime=23496 state=PAUSED status=placing placed=20 toPlace=600 fuel=0 crate=true printerLoaded=true printerErrored=false anchor=6,100,0 currentTarget=13,100,1 missingItem=none flying=0 flyingDetail=[] inv=[0:create:schematic x1]
+> cfctest count 6 100 0 12 10 5 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=12x10x5 block=minecraft:dirt count=20 total=600
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest setup base_full cannon=(0,100,0) target=(6,100,0) size=10x2x1 pattern=dirt attach=creative fuel=0 replaceBE=0
+  [cfctest] SETUP ok name=base_full file=base_full.nbt size=10x2x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,2,1]
+> cfctest bench base_full 0 100 0 400 60 40 200
+  [cfctest] BENCH armed label=base_full cannon=0,100,0 gameTime=23516 maxTicks=400 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+BENCH base_full: label=base_full outcome=stopped cannon=0,100,0 armGameTime=23516 startGameTime=23518 endGameTime=23778 elapsedTicks=261 progressTicks=220 stoppedElapsed=221 wallMillis=13049 expectedBlocks=20 startPlaced=0 peakPlaced=20 placedDelta=20 blocksPerTick=0.091 blocksPerGameSecond=1.82 blocksPerRealSecond=1.53 rows=261 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0
+> cfctest report 0 100 0
+  [cfctest] REPORT cannon=0,100,0 gameTime=23782 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+> cfctest count 6 100 0 10 2 1 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=10x2x1 block=minecraft:dirt count=20 total=20
+> cfc reload   [config change restore defaults]
+  CFC configuration reloaded.
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest setup fast_full cannon=(0,100,0) target=(6,100,0) size=12x5x5 pattern=dirt attach=creative fuel=0 replaceBE=0
+  [cfctest] SETUP ok name=fast_full file=fast_full.nbt size=12x5x5 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[12,5,5]
+> cfctest bench fast_full 0 100 0 300 60 40 200
+  [cfctest] BENCH armed label=fast_full cannon=0,100,0 gameTime=23808 maxTicks=300 pauseGrace=60 settleTicks=40 maxArmTicks=200 state=PAUSED
+BENCH fast_full: label=fast_full outcome=stopped cannon=0,100,0 armGameTime=23808 startGameTime=23810 endGameTime=24015 elapsedTicks=206 progressTicks=165 stoppedElapsed=166 wallMillis=10300 expectedBlocks=300 startPlaced=0 peakPlaced=300 placedDelta=300 blocksPerTick=1.818 blocksPerGameSecond=36.36 blocksPerRealSecond=29.13 rows=206 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=1
+> cfctest report 0 100 0
+  [cfctest] REPORT cannon=0,100,0 gameTime=24019 state=STOPPED status=finished placed=0 toPlace=0 fuel=0 crate=true printerLoaded=false printerErrored=false anchor=null currentTarget=null missingItem=none flying=0 flyingDetail=[] inv=[1:create:empty_schematic x1]
+> cfctest count 6 100 0 12 5 5 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=12x5x5 block=minecraft:dirt count=300 total=300

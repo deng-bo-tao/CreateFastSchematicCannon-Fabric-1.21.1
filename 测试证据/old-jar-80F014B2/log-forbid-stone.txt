@@ -1,0 +1,10 @@
+[14:22:11] [Server thread/INFO]: Block [minecraft:stone] in [6,100,0] is forbid by CFC
+[14:22:11] [Server thread/INFO]: Block [minecraft:stone] in [7,100,0] is forbid by CFC
+[14:22:11] [Server thread/INFO]: Block [minecraft:stone] in [8,100,0] is forbid by CFC
+[14:22:11] [Server thread/INFO]: Block [minecraft:stone] in [9,100,0] is forbid by CFC
+[14:22:11] [Server thread/INFO]: Block [minecraft:stone] in [10,100,0] is forbid by CFC
+[14:22:11] [Server thread/INFO]: Block [minecraft:stone] in [11,100,0] is forbid by CFC
+[14:22:11] [Server thread/INFO]: Block [minecraft:stone] in [12,100,0] is forbid by CFC
+[14:22:11] [Server thread/INFO]: Block [minecraft:stone] in [13,100,0] is forbid by CFC
+[14:22:11] [Server thread/INFO]: Block [minecraft:stone] in [14,100,0] is forbid by CFC
+[14:22:11] [Server thread/INFO]: Block [minecraft:stone] in [15,100,0] is forbid by CFC

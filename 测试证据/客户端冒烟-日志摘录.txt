@@ -1,0 +1,28 @@
+# 客户端冒烟日志摘录（2026-12-25）
+客户端目录：E:\mc\_cfc_client_test
+客户端 mod 列表（仅最小依赖，不含 cfctest）：architectury-13.0.12-fabric.jar, create-fabric-6.0.10.10+1.21.1.jar, CreateFastSchematicCannon-2.6.3-1.21.1-fabric.jar, fabric-api-0.116.19+1.21.1.jar, ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar
+CFC jar SHA-256：02C4D3CEE46765135DA918FEC31B5E25AACF498ABD8A376AD1260810986587F5
+
+## 关键日志
+ Loading Minecraft 1.21.1 with Fabric Loader 0.19.5
+	- createfastschematiccannon 2.6.3-1.21.1-fabric
+ CFC configuration applied: speed=20, maxWork=20ms, tickProtection=true, lazyTick=5, blocks_unbreak=[create:blaze_burner], debug=true, gunpowderCompat=false
+ Create: Fast Schematic Cannon (Fabric 1.21.1 port) initialized; speed multiplier: 20
+ Connecting to 127.0.0.1, 25590
+
+## 关键词计数（整份 client-stdout.log）
+createfastschematiccannon = 1
+Mixin apply = 0
+MixinTransformerError = 0
+Ticking entity = 0
+ConcurrentModificationException = 0
+NullPointerException = 0
+FileNotFoundException = 892
+unable to load model = 892
+Unable to load model = 892
+
+说明：
+- 客户端用 Fabric Loader 0.19.5 启动并成功加入隔离服务端（CfcClient joined the game），进入世界后渲染正常（截图 客户端进服-14.42.19.png），游戏中无 CFC 相关异常。
+- client-stdout.log 中的大量 WARN/FileNotFoundException 均来自 Create Reforged 本体的 create: 物品模型资源缺失（与 CFC 无关；CFC 只含 icon 与 mixin，无物品/方块/模型）；CFC 初始化日志正常。
+- 尝试用 /tp 让玩家到高空测试平台看蓝图炮时玩家摔落死亡（测试传送落点选在平台外，环境/操作原因）；首次进服与渲染截图已取得，未再继续互动。
+- 测试完成后已停止客户端与隔离服务端。

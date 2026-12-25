@@ -1,0 +1,201 @@
+{
+  "fast_window": {
+    "rows": 210,
+    "progressRows": 210,
+    "placedAtLastProgressRow": 382,
+    "progressIncrementHistogram": {
+      "1": 38,
+      "2": 172
+    },
+    "firstRowWithPlaced>0": "1",
+    "firstSTOPPEDRow": null,
+    "lastRow": {
+      "elapsedTick": "210",
+      "gameTime": "23213",
+      "blocksPlaced": "382",
+      "state": "RUNNING",
+      "status": "placing"
+    }
+  },
+  "base_window": {
+    "rows": 210,
+    "progressRows": 210,
+    "placedAtLastProgressRow": 20,
+    "progressIncrementHistogram": {
+      "0": 190,
+      "1": 20
+    },
+    "firstRowWithPlaced>0": "1",
+    "firstSTOPPEDRow": null,
+    "lastRow": {
+      "elapsedTick": "210",
+      "gameTime": "23475",
+      "blocksPlaced": "20",
+      "state": "RUNNING",
+      "status": "placing"
+    }
+  },
+  "fast_full": {
+    "rows": 206,
+    "progressRows": 165,
+    "placedAtLastProgressRow": 300,
+    "progressIncrementHistogram": {
+      "1": 30,
+      "2": 135
+    },
+    "firstRowWithPlaced>0": "1",
+    "firstSTOPPEDRow": "166",
+    "lastRow": {
+      "elapsedTick": "206",
+      "gameTime": "24015",
+      "blocksPlaced": "0",
+      "state": "STOPPED",
+      "status": "finished"
+    }
+  },
+  "base_full": {
+    "rows": 261,
+    "progressRows": 220,
+    "placedAtLastProgressRow": 20,
+    "progressIncrementHistogram": {
+      "0": 200,
+      "1": 20
+    },
+    "firstRowWithPlaced>0": "1",
+    "firstSTOPPEDRow": "221",
+    "lastRow": {
+      "elapsedTick": "261",
+      "gameTime": "23778",
+      "blocksPlaced": "0",
+      "state": "STOPPED",
+      "status": "finished"
+    }
+  },
+  "notickprotect": {
+    "rows": 206,
+    "progressRows": 165,
+    "placedAtLastProgressRow": 300,
+    "progressIncrementHistogram": {
+      "1": 30,
+      "2": 135
+    },
+    "firstRowWithPlaced>0": "1",
+    "firstSTOPPEDRow": "166",
+    "lastRow": {
+      "elapsedTick": "206",
+      "gameTime": "25291",
+      "blocksPlaced": "0",
+      "state": "STOPPED",
+      "status": "finished"
+    }
+  },
+  "budget1": {
+    "rows": 54,
+    "progressRows": 13,
+    "placedAtLastProgressRow": 24,
+    "progressIncrementHistogram": {
+      "1": 2,
+      "2": 11
+    },
+    "firstRowWithPlaced>0": "1",
+    "firstSTOPPEDRow": "14",
+    "lastRow": {
+      "elapsedTick": "54",
+      "gameTime": "25376",
+      "blocksPlaced": "0",
+      "state": "STOPPED",
+      "status": "finished"
+    }
+  },
+  "v2_speed400_settle": {
+    "rows": 154,
+    "progressRows": 13,
+    "placedAtLastProgressRow": 473,
+    "progressIncrementHistogram": {
+      "36": 8,
+      "37": 5
+    },
+    "firstRowWithPlaced>0": "1",
+    "firstSTOPPEDRow": "14",
+    "lastRow": {
+      "elapsedTick": "154",
+      "gameTime": "27264",
+      "blocksPlaced": "0",
+      "state": "STOPPED",
+      "status": "finished"
+    }
+  },
+  "v2_speed400_budget1": {
+    "rows": 154,
+    "progressRows": 13,
+    "placedAtLastProgressRow": 473,
+    "progressIncrementHistogram": {
+      "36": 8,
+      "37": 5
+    },
+    "firstRowWithPlaced>0": "1",
+    "firstSTOPPEDRow": "14",
+    "lastRow": {
+      "elapsedTick": "154",
+      "gameTime": "27449",
+      "blocksPlaced": "0",
+      "state": "STOPPED",
+      "status": "finished"
+    }
+  },
+  "v2_budget_chest": {
+    "rows": 154,
+    "progressRows": 13,
+    "placedAtLastProgressRow": 462,
+    "progressIncrementHistogram": {
+      "32": 1,
+      "33": 1,
+      "35": 1,
+      "36": 8,
+      "37": 2
+    },
+    "firstRowWithPlaced>0": "1",
+    "firstSTOPPEDRow": "14",
+    "lastRow": {
+      "elapsedTick": "154",
+      "gameTime": "28095",
+      "blocksPlaced": "0",
+      "state": "STOPPED",
+      "status": "finished"
+    }
+  },
+  "lazy1": {
+    "rows": 36,
+    "progressRows": 5,
+    "placedAtLastProgressRow": 10,
+    "progressIncrementHistogram": {
+      "2": 5
+    },
+    "firstRowWithPlaced>0": "1",
+    "firstSTOPPEDRow": "6",
+    "lastRow": {
+      "elapsedTick": "36",
+      "gameTime": "25602",
+      "blocksPlaced": "0",
+      "state": "STOPPED",
+      "status": "finished"
+    }
+  },
+  "v2_burner_clear2": {
+    "rows": 46,
+    "progressRows": 5,
+    "placedAtLastProgressRow": 10,
+    "progressIncrementHistogram": {
+      "2": 5
+    },
+    "firstRowWithPlaced>0": "1",
+    "firstSTOPPEDRow": "6",
+    "lastRow": {
+      "elapsedTick": "46",
+      "gameTime": "22148",
+      "blocksPlaced": "0",
+      "state": "STOPPED",
+      "status": "finished"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+> cfc reload   [config change restore defaults]
+  CFC configuration reloaded.
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfc reload   [config change unknown valid id]
+  CFC configuration reloaded.
+> cfc reload
+  CFC configuration reloaded.
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest fill 6 100 0 10 1 1 minecraft:stone
+  [cfctest] FILL from=6,100,0 size=10x1x1 block=minecraft:stone set=10
+> cfctest setup v2_ids_unknown cannon=(0,100,0) target=(6,100,0) size=10x1x1 pattern=dirt attach=creative fuel=0 replaceBE=0
+  [cfctest] SETUP ok name=v2_ids_unknown file=v2_ids_unknown.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+> cfctest bench v2_ids_unknown 0 100 0 100 25 40 200
+  [cfctest] BENCH armed label=v2_ids_unknown cannon=0,100,0 gameTime=22364 maxTicks=100 pauseGrace=25 settleTicks=40 maxArmTicks=200 state=PAUSED
+BENCH v2_ids_unknown: label=v2_ids_unknown outcome=stopped cannon=0,100,0 armGameTime=22364 startGameTime=22366 endGameTime=22411 elapsedTicks=46 progressTicks=5 stoppedElapsed=6 wallMillis=2299 expectedBlocks=10 startPlaced=0 peakPlaced=10 placedDelta=10 blocksPerTick=2.000 blocksPerGameSecond=40.00 blocksPerRealSecond=4.35 rows=46 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0
+> cfctest count 6 100 0 10 1 1 minecraft:stone
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:stone count=0 total=10
+> cfctest count 6 100 0 10 1 1 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=10 total=10
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest fill 6 100 0 10 1 1 minecraft:stone
+  [cfctest] FILL from=6,100,0 size=10x1x1 block=minecraft:stone set=10
+> cfctest setup v2_ids_invalid_kept cannon=(0,100,0) target=(6,100,0) size=10x1x1 pattern=dirt attach=creative fuel=0 replaceBE=0
+  [cfctest] SETUP ok name=v2_ids_invalid_kept file=v2_ids_invalid_kept.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+> cfctest bench v2_ids_invalid_kept 0 100 0 100 25 40 200
+  [cfctest] BENCH armed label=v2_ids_invalid_kept cannon=0,100,0 gameTime=22445 maxTicks=100 pauseGrace=25 settleTicks=40 maxArmTicks=200 state=PAUSED
+BENCH v2_ids_invalid_kept: label=v2_ids_invalid_kept outcome=stopped cannon=0,100,0 armGameTime=22445 startGameTime=22447 endGameTime=22492 elapsedTicks=46 progressTicks=5 stoppedElapsed=6 wallMillis=2292 expectedBlocks=10 startPlaced=0 peakPlaced=10 placedDelta=10 blocksPerTick=2.000 blocksPerGameSecond=40.00 blocksPerRealSecond=4.36 rows=46 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=0
+> cfctest count 6 100 0 10 1 1 minecraft:stone
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:stone count=0 total=10
+> cfctest count 6 100 0 10 1 1 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=10 total=10
+> cfc reload   [config change restore defaults]
+  CFC configuration reloaded.
+> cfc reload   [config change invalid SpeedupPerTick=0]
+  Invalid or missing CFC setting: SpeedupPerTick
+> cfctest clear 4 99 -2 16 12 10
+  [cfctest] CLEAR from=4,99,-2 size=16x12x10 set=1920
+> cfctest setup v2_ids_bad_speed cannon=(0,100,0) target=(6,100,0) size=10x1x1 pattern=dirt attach=creative fuel=0 replaceBE=0
+  [cfctest] SETUP ok name=v2_ids_bad_speed file=v2_ids_bad_speed.nbt size=10x1x1 pattern=dirt attach=creative_crate@1,100,0 fuelSlot=0 replaceBE=false cannon=0,100,0 target=6,100,0 crate=true anchorTag=[I;6,100,0] boundsTag=[10,1,1]
+> cfctest bench v2_ids_bad_speed 0 100 0 100 25 30 200
+  [cfctest] BENCH armed label=v2_ids_bad_speed cannon=0,100,0 gameTime=22527 maxTicks=100 pauseGrace=25 settleTicks=30 maxArmTicks=200 state=STOPPED
+BENCH v2_ids_bad_speed: label=v2_ids_bad_speed outcome=stopped cannon=0,100,0 armGameTime=22527 startGameTime=22530 endGameTime=22565 elapsedTicks=36 progressTicks=5 stoppedElapsed=6 wallMillis=1798 expectedBlocks=10 startPlaced=0 peakPlaced=10 placedDelta=10 blocksPerTick=2.000 blocksPerGameSecond=40.00 blocksPerRealSecond=5.56 rows=36 endState=STOPPED endStatus=finished fuel=0 crate=true missingItem=none anchor=null currentTarget=null placed=0 toPlace=0 flying=1
+> cfctest count 6 100 0 10 1 1 minecraft:dirt
+  [cfctest] COUNT from=6,100,0 size=10x1x1 block=minecraft:dirt count=9 total=10
+> cfc reload   [config change restore defaults]
+  CFC configuration reloaded.
+> cfc reload
+  CFC configuration reloaded.

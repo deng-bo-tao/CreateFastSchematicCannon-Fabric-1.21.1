@@ -1,0 +1,47 @@
+{
+  "cfcJar": {
+    "path": "E:\\mc\\_cfc_test\\server\\mods\\CreateFastSchematicCannon-2.6.3-1.21.1-fabric.jar",
+    "size": 84136,
+    "sha256": "02c4d3cee46765135da918fec31b5e25aacf498abd8a376ad1260810986587f5"
+  },
+  "harnessJar": {
+    "path": "E:\\mc\\_cfc_test\\server\\mods\\cfctest-1.0.0.jar",
+    "size": 22915,
+    "sha256": "17248a671404183a52c770ea78df9dff817d357f9a007f6b694eaee878bf70e9"
+  },
+  "configSha256": "7790a3d0e3408935b8711de0a128bf01f7933ff23e333a9e0ce1fe7e87fd8eac",
+  "configHasBom": false,
+  "logHealth": {
+    "Ticking": 0,
+    "ConcurrentModification": 0,
+    "MixinApplyFailed": 0,
+    "Exception": 0,
+    "ERROR": 0
+  },
+  "logWarnings": [
+    "[14:30:42] [main/WARN]: Warnings were found!",
+    "[14:30:42] [main/WARN]: Reference map 'forgeconfigapiport.common.refmap.json' for forgeconfigapiport.common.mixins.json could not be read. If this is a development environment you can ignore this message",
+    "[14:30:42] [main/WARN]: Error loading class: com/electronwill/nightconfig/core/io/IoUtils (java.lang.ClassNotFoundException: com/electronwill/nightconfig/core/io/IoUtils)",
+    "[14:30:49] [main/WARN]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:item] are present in data pack: c:zinc_ingots",
+    "[14:30:50] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!",
+    "[14:30:50] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.",
+    "[14:30:50] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.",
+    "[14:30:50] [Server thread/WARN]: To change this, set \"online-mode\" to \"true\" in the server.properties file."
+  ],
+  "logErrors": [],
+  "cfcApplied": [
+    "[14:30:47] [main/INFO]: CFC configuration applied: speed=20, maxWork=20ms, tickProtection=true, lazyTick=5, blocks_unbreak=[create:blaze_burner], debug=true, gunpowderCompat=false"
+  ],
+  "forgeConfigPortWatcher": "#Disables File Watcher. Used to automatically update config if its file has been modified.\ndisableConfigWatcher = true\n#A config option mainly for developers. Logs out configuration values that do not have translations when running a client in a development environment.\nlogUntranslatedConfigurationWarnings = true\n#Path to load default configs from, intended for setting global server configs for newly created worlds, but also works when recreating client and common configs.\ndefaultConfigsPath = \"defaultconfigs\"\n",
+  "reloadDefaults": "CFC configuration reloaded.",
+  "defaultValues": {
+    "EnableCannonSpeedUp": "true",
+    "SpeedupPerTick": "20",
+    "MaxCannonWorkMillisPerTick": "20",
+    "EnableCannonTickProtection": "true",
+    "lazyTick": "5",
+    "blocks_unbreak": "[\"create:blaze_burner\"]",
+    "debug": "true",
+    "gunpowder_blocks_compat": "false"
+  }
+}
